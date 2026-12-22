@@ -4,10 +4,195 @@
 @media(max-width:960px){.tiles{grid-template-columns:repeat(3,1fr)}nav{gap:14px}.hero{grid-template-columns:1.2fr 1fr}}
 @media(max-width:700px){.hero,.pair{grid-template-columns:1fr}.hero{gap:16px}.photo{width:72%;max-width:300px;justify-self:center}.tiles{grid-template-columns:repeat(2,1fr)}.tiles a{padding:12px;font-size:14px;overflow-wrap:anywhere}.hero h1{overflow-wrap:anywhere;font-size:clamp(29px,8.6vw,49px)}nav{font-size:14px;gap:9px 16px}header{gap:12px}section:not(.hero){margin:35px 0}.row{font-size:15px}body{font-size:16px}}
 @media print{header,.hero,.tiles,footer,button,.photo{display:none}.pair{display:block}details>*{display:block}}
-nav{gap:12px 18px}.years{padding:0;list-style:none}.years li{border-left:3px solid #16786d;padding:3px 0 6px 16px}.years b{display:block;color:#12615c}.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:18px}.shelf .card{padding:24px;min-width:0}.shelf h3{font-size:20px;overflow-wrap:anywhere}.shelf details{padding:12px 0 0;border:none;border-top:1px solid #ccd9d5;border-radius:0;background:transparent}.shelf summary{font-size:15px}.shelf p{font-size:16px}.shelf .tag{display:block;margin-bottom:13px}.shelf .card:nth-child(3n+2){background:#dfefe7}.shelf .card:nth-child(3n){background:#f8e7ce}.shelf .tag{color:#853e1d}#work li{margin-bottom:14px}nav{max-width:900px}.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.gallery button{display:flex;flex-direction:column;padding:0;overflow:hidden;background:white;color:#103e40;border:1px solid #d6dfd9;text-align:left;line-height:1.35;font-size:16px}.gallery button:hover{border-color:#16786d;background:#e6f1ee}.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}.gallery span{padding:14px;display:block}.gallery em{display:block;font-size:13px;font-style:normal;color:#216861;margin-bottom:6px}#awards .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}#awards img{aspect-ratio:1.45;object-fit:contain;background:#eaf0ed;padding:10px}dialog{width:min(94vw,1040px);max-height:95vh;background:#103e40;color:white;border:none;border-radius:15px;padding:14px}dialog::backdrop{background:#061718db}dialog img{display:block;width:100%;height:65vh;object-fit:contain}dialog .row{margin:0;justify-content:space-between;gap:7px}dialog button{padding:8px 14px}dialog p{text-align:center;font-size:16px;margin:8px auto 0}dialog small{margin:0}body:has(dialog[open]){overflow:hidden}@media(max-width:900px){.gallery,#awards .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){#awards .gallery{grid-template-columns:1fr}.gallery span{padding:10px}.gallery button{font-size:14px}dialog img{height:55vh}}@media print{dialog{display:none}}#gallery h3{margin-top:30px}.gallery.wide{grid-template-columns:repeat(3,minmax(0,1fr))}.wide img{aspect-ratio:1.45;object-fit:contain;background:#e6eeea}#methods details{line-height:1.65}@media(max-width:650px){.gallery.wide{grid-template-columns:1fr}}@media print{#methods details:not([open])>*{display:block}}</style></head><body id="top">
-<header><a href="#top" class="brand"><b>ИР</b>Иван Родионов</a><nav aria-label="Разделы сайта"><a href="#about">Обо мне</a><a href="#drawing">Черчение</a><a href="#craft">Художественный труд</a><a href="#gallery">Работы учеников</a><a href="#methods">Педагогам</a><a href="#ai">ИИ</a><a href="#publications">Авторские работы</a><a href="#work">Достижения</a><a href="#awards">Дипломы</a><a href="#contact">Контакты</a></nav></header>
-<main><section class="hero"><div><div class="tag">Костанай · Школа № 23</div><h1>Иван Александрович<br>Родионов</h1><p>Магистр педагогических наук · Педагог-исследователь</p><p>Учитель художественного труда, автор учебно-методических пособий и цифровых образовательных ресурсов.</p><p>Здесь можно научиться читать чертежи, придумать изделие и пройти путь от первого эскиза до готовой работы.</p><div class="row"><a class="btn" href="#drawing">Выбрать урок ↓</a><a href="#methods">Материалы для коллег</a></div></div>
-<div class="photo"><img src="media/ivan.jpg" width="1000" height="1000" style="height:auto" alt="Иван Александрович Родионов"></div></section>
+nav{gap:12px 18px}.years{padding:0;list-style:none}.years li{border-left:3px solid #16786d;padding:3px 0 6px 16px}.years b{display:block;color:#12615c}.shelf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,305px),1fr));gap:18px}.shelf .card{padding:24px;min-width:0}.shelf h3{font-size:20px;overflow-wrap:anywhere}.shelf details{padding:12px 0 0;border:none;border-top:1px solid #ccd9d5;border-radius:0;background:transparent}.shelf summary{font-size:15px}.shelf p{font-size:16px}.shelf .tag{display:block;margin-bottom:13px}.shelf .card:nth-child(3n+2){background:#dfefe7}.shelf .card:nth-child(3n){background:#f8e7ce}.shelf .tag{color:#853e1d}#work li{margin-bottom:14px}nav{max-width:900px}.gallery{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.gallery button{display:flex;flex-direction:column;padding:0;overflow:hidden;background:white;color:#103e40;border:1px solid #d6dfd9;text-align:left;line-height:1.35;font-size:16px}.gallery button:hover{border-color:#16786d;background:#e6f1ee}.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover}.gallery span{padding:14px;display:block}.gallery em{display:block;font-size:13px;font-style:normal;color:#216861;margin-bottom:6px}#awards .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}#awards img{aspect-ratio:1.45;object-fit:contain;background:#eaf0ed;padding:10px}dialog{width:min(94vw,1040px);max-height:95vh;background:#103e40;color:white;border:none;border-radius:15px;padding:14px}dialog::backdrop{background:#061718db}dialog img{display:block;width:100%;height:65vh;object-fit:contain}dialog .row{margin:0;justify-content:space-between;gap:7px}dialog button{padding:8px 14px}dialog p{text-align:center;font-size:16px;margin:8px auto 0}dialog small{margin:0}body:has(dialog[open]){overflow:hidden}@media(max-width:900px){.gallery,#awards .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){#awards .gallery{grid-template-columns:1fr}.gallery span{padding:10px}.gallery button{font-size:14px}dialog img{height:55vh}}@media print{dialog{display:none}}#gallery h3{margin-top:30px}.gallery.wide{grid-template-columns:repeat(3,minmax(0,1fr))}.wide img{aspect-ratio:1.45;object-fit:contain;background:#e6eeea}#methods details{line-height:1.65}@media(max-width:650px){.gallery.wide{grid-template-columns:1fr}}@media print{#methods details:not([open])>*{display:block}}</style><meta name="theme-color" content="#fcfaf3">
+<meta name="description" content="Иван Александрович Родионов, учитель художественного труда в Костанае. Уроки черчения, творческие проекты учеников и методические материалы для учителей.">
+<style>
+@font-face{font-family:Workshop;src:url("type/manrope-400.woff") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:Workshop;src:url("type/manrope-700.woff") format("woff");font-weight:700;font-display:swap}
+@font-face{font-family:Lettering;src:url("type/caveat-700.woff") format("woff");font-weight:700;font-display:swap}
+:root{--ink:#0d3e40;--aqua:#006e68;--ochre:#edaa32;--paper:#fcfaf3;--ui:Workshop,Arial,sans-serif}
+body{background:var(--paper)}
+.inner,main,footer{margin:0 auto;width:min(91%,1216px)}
+.jump{position:absolute;top:0;left:12px;transform:translateY(-150%);padding:14px;background:#fff;z-index:50}
+.jump:focus{transform:none}
+.mast{width:100%;padding:0;font-family:var(--ui);isolation:isolate;z-index:5;position:relative;background:var(--paper);display:block;border-bottom:1px solid #123b3728}
+.mast .inner{position:relative;display:flex;align-items:center;gap:32px;justify-content:space-between;min-height:92px}
+.mast a{text-decoration:none}
+.signature{display:flex;align-items:center;gap:10px;color:var(--ink);flex-shrink:0}
+.signature span{font:700 36px/.9 Lettering,cursive;transform:rotate(-3deg) translateY(-2px)}
+.signature small{font:700 10px/1.5 var(--ui);letter-spacing:.135em;text-transform:uppercase;margin:6px 0 0 5px;transform:rotate(3deg)}
+.mast nav{display:flex;justify-content:flex-end;align-items:center;gap:clamp(18px,2.6vw,42px);font:700 clamp(14px,1.1vw,16px)/1.4 var(--ui);flex-wrap:nowrap}
+.mast nav a,.mast summary{color:var(--ink);white-space:nowrap;padding:12px 0}
+.mast nav a:hover,.mast summary:hover,.mast nav details[open] summary{color:var(--aqua);text-decoration:underline;text-decoration-color:var(--ochre);text-decoration-thickness:2px;text-underline-offset:6px}
+.mast details{position:relative;margin:0;border:0;padding:0;background:transparent}
+.mast summary{list-style:none;display:flex;align-items:center;gap:9px}
+.mast summary::-webkit-details-marker{display:none}
+.mast summary:after{display:block;content:"";height:6px;width:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.mast details[open] summary:after{transform:translateY(1px) rotate(225deg)}
+.mast details>div{position:absolute;left:-18px;top:100%;min-width:225px;padding:9px;background:white;box-shadow:0 14px 36px #0f3b3921;border-radius:12px;border:1px solid #15373120}
+.mast details a{display:block;padding:12px 13px!important;border-radius:6px}
+.mast details a:hover{background:#edf5ee}
+.mast nav .contact-link,.hamb{display:flex;align-items:center;gap:16px;border:1.3px solid #0d3e4099;padding:12px 20px;border-radius:100px;line-height:1.3}
+.mast nav .contact-link:hover,.hamb:hover{background:var(--ink);color:white;text-decoration:none}
+.contact-link svg,.hero-links svg,.schools svg{width:19px;height:19px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hamb{display:none;color:var(--ink);background:none}
+.hero{
+ width:100vw;position:relative;margin:0 calc(50% - 50vw);isolation:isolate;display:block;font-family:var(--ui);
+ overflow:hidden;border-radius:0;color:var(--ink);padding:0;background:#faf8ef;
+ background-image:radial-gradient(ellipse at 53% 22%,#fffefa,#faf8ef 74%);
+ border-bottom:1px solid #183f412d
+}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(to right,#05595414 1px,transparent 1px),linear-gradient(to bottom,#05595414 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(105deg,#0001 4%,#0000 24%,#000b 64%,#0009 94%);-webkit-mask-image:linear-gradient(105deg,#0001 4%,#0000 24%,#000b 64%,#0009 94%)}
+.hero:after{content:"";position:absolute;left:0;right:0;height:13px;bottom:0;background:repeating-linear-gradient(90deg,#14353155 0 1px,transparent 1px 50px) left bottom / 100% 13px no-repeat,repeating-linear-gradient(90deg,#14353142 0 1px,transparent 1px 10px) left bottom / 100% 6px no-repeat}
+.canvas{display:grid;grid-template-columns:48% 52%;grid-template-rows:auto auto;align-content:center;align-items:center;padding:clamp(44px,4.2vw,70px) 0 clamp(56px,5vw,82px)}
+.headline,.credentials{min-width:0;position:relative;z-index:1;grid-column:1}
+.headline{align-self:end}
+.credentials{align-self:start}
+.profession{color:var(--aqua);font-weight:700;letter-spacing:.14em;font-size:clamp(12px,1.02vw,15px);text-transform:uppercase;display:flex;align-items:center;gap:13px;line-height:1.4}
+.profession svg{transform:rotate(-5deg)}
+.hero h1{font:700 clamp(35px,3.55vw,48px)/1.13 var(--ui);letter-spacing:-.052em;margin:23px 0 0;color:#142f32}
+.hero h1>span{position:relative;display:block;width:max-content;font-size:2.26em;line-height:1.07;letter-spacing:-.067em;color:var(--ink);padding-bottom:.02em}
+.hero h1 svg{position:absolute;left:0;bottom:-.155em;width:103%;height:.21em;pointer-events:none}
+.hero p.qual{margin:36px 0 0;font-size:clamp(14px,1.23vw,17px);color:#204346;max-width:none;display:flex;gap:.65em;align-items:center;line-height:1.48;font-weight:700;letter-spacing:-.014em}
+.qual i{display:inline-block;width:5px;height:5px;background:#d79121;border-radius:50%;flex-shrink:0}
+.schools{list-style:none;margin:24px 0 0;padding:0;max-width:33em;font-size:clamp(14px,1.24vw,17px);line-height:1.52;color:#334d4c}
+.schools li{display:flex;align-items:flex-start;gap:13px}
+.schools li:first-child span{max-width:22em;text-wrap:balance}
+.schools li+li{margin-top:11px}
+.schools svg{width:21px;height:21px;color:#1c746c;flex:none;margin-top:.13em;stroke-width:1.55}
+.hero-links{display:flex;align-items:center;gap:14px;margin-top:33px;font-size:clamp(14px,1.2vw,16px);font-weight:700}
+.hero-links a{display:flex;align-items:center;justify-content:center;gap:13px;padding:16px 23px;min-height:54px;text-decoration:none;border-radius:10px;line-height:1.25;transition:transform .18s,background-color .18s}
+.hero-links a:hover{transform:translateY(-3px)}
+.hero-links .go{background:var(--ink);color:white;gap:25px}
+.hero-links .go:hover{background:#046b66}
+.go svg{color:#ffca63}
+.faculty{border:1px solid #719390}
+.faculty:hover{background:#e0efe6}
+.desk{position:relative;grid-column:2;grid-row:1/3;aspect-ratio:1.25;width:106%;margin-left:-2%;min-width:0;align-self:center;container-type:inline-size}
+.tools{position:absolute;inset:0;width:100%;height:100%;mix-blend-mode:multiply;pointer-events:none}
+.portray,.sample{position:absolute;display:block;text-decoration:none;background-color:#fffefa;box-shadow:0 1px 3px #15291845,0 10px 18px #35200625,0 23px 36px #171b151c;transition:transform .25s}
+.portray{top:12%;left:23.5%;width:48%;padding:1.45%;padding-bottom:2.35%;transform:rotate(4deg)}
+.portray:before,.sample:before{content:"";position:absolute;z-index:1;display:block;left:31%;top:-3.4%;width:39%;height:9.8%;transform:rotate(-9deg);background-color:#eed9aeca;background-image:repeating-linear-gradient(88deg,#fff7cf44 0 1px,transparent 1px 3px);clip-path:polygon(0 0,100% 0,99% 14%,100% 23%,99% 30%,100% 43%,99% 52%,100% 64%,99% 83%,100% 100%,0 98%,1% 85%,0 71%,1% 63%,0 50%,1% 42%,0 25%,1% 17%)}
+.portray img,.sample img{display:block;width:100%;object-fit:cover}
+.portray img{height:auto;aspect-ratio:1/1.09}
+.sample{width:36%;padding:1.35%;padding-bottom:1.1%;left:11.5%;bottom:1.5%;transform:rotate(-9deg)}
+.sample img{height:auto;aspect-ratio:1.62}
+.sample:before{left:34%;top:-5.2%;width:33%;height:12.5%;transform:rotate(6deg)}
+.sample span{display:flex;justify-content:center;align-items:center;gap:5%;color:#113e3f;font:700 21px/1.12 Lettering,cursive;font-size:3.65cqw;padding:3.5% 0 1%}
+.sample span svg{width:10%}
+.sample:hover,.sample:focus-visible{transform:rotate(-3deg) scale(1.05)}
+.portray:hover,.portray:focus-visible{transform:rotate(1.5deg)}
+#drawing h2{font:700 clamp(30px,3.1vw,45px)/1.1 var(--ui);letter-spacing:-.04em}
+#drawing .tag{display:flex;align-items:center;gap:12px;margin-bottom:10px;color:var(--aqua);font:700 13px/1.45 var(--ui);letter-spacing:.12em}
+#drawing .tag:before{content:"";width:35px;background:var(--ochre);height:3px}
+#drawing{margin-top:42px}
+html{overflow-x:clip}
+@media(min-width:961px) and (max-width:1120px){
+.mast nav{gap:17px;font-size:14px}.mast .inner{gap:16px}.hero-links a{padding:14px 18px}.hero-links{gap:12px}.hero-links .go{gap:14px}
+}
+@media(max-width:960px){
+  .mast .inner{min-height:76px}
+  .signature span{font-size:30px}.signature small{font-size:9px}.signature svg{width:44px}
+  .mast .hamb{display:flex;gap:10px;padding:9px 15px;font:700 15px var(--ui)}
+  .mast nav{display:none;position:absolute;left:0;right:0;top:calc(100% - 2px);background:#fffefa;border:1px solid #123b3726;padding:12px 18px 19px;box-shadow:0 14px 27px #132e2c24;z-index:4;border-radius:14px;max-height:calc(100dvh - 90px);overflow-y:auto;font-size:16px}
+  .mast.unfold nav{display:block}.mast nav>a:not(.contact-link){display:block}.mast summary{justify-content:space-between;padding-right:5px}
+  .mast details>div{position:static;padding:0 5px;box-shadow:none;border:0;background:#edf5ee;min-width:0}
+  .mast nav .contact-link{margin-top:8px;justify-content:space-between}
+  .hero-links{flex-wrap:wrap;gap:10px;margin-top:24px}.hero-links .go,.hero-links a{padding:13px;min-height:46px;gap:9px}
+  .hero h1{font-size:3.86vw}.hero p.qual{font-size:14px;flex-wrap:wrap;gap:0 8px}.schools{margin-top:16px}
+  .profession{font-size:11px;gap:8px}.profession svg{width:30px}
+}
+@media(min-width:701px) and (max-width:915px){
+  .hero p.qual{display:grid;margin-top:25px}.qual i{display:none}.hero-links a,.hero-links .go{font-size:13px;gap:7px;padding:12px}.hero-links .faculty svg{display:none}
+  .desk{width:110%}.hero-links{gap:7px}
+}
+@media(max-width:700px){
+  .inner,main,footer{width:89%}.mast .inner{min-height:70px}.signature svg{width:40px}.signature span{font-size:28px}.signature small{font-size:8px}.signature{gap:5px}
+  .canvas{grid-template-columns:100%;grid-template-rows:auto auto auto;padding:32px 0 39px}
+  .headline,.credentials{grid-column:1}.desk{grid-row:2;grid-column:1;width:min(102%,440px);margin:25px auto 20px;justify-self:center}
+  .headline{text-align:center}.profession{justify-content:center;letter-spacing:.1em;font-size:clamp(10px,2.7vw,13px)}
+  .hero h1{font-size:clamp(26px,7.6vw,41px);margin-top:13px}.hero h1>span{margin-inline:auto}
+  .hero p.qual{margin:0;justify-content:center;line-height:1.55;font-size:clamp(13px,3.5vw,16px)}
+  .schools{margin:19px auto 0;max-width:430px}.schools li{gap:10px}.schools li+li{margin-top:8px}
+  .hero-links{justify-content:center;margin:21px auto 0;flex-wrap:nowrap;font-size:clamp(13px,3.35vw,16px)}
+  .hero-links .go,.hero-links a{padding:13px;gap:9px;white-space:nowrap}
+  #drawing{margin-top:31px}#drawing .tag{font-size:11px}
+}
+@media(max-width:520px){
+  .hero p.qual{display:block;text-align:center}.qual span{display:block}.qual i{display:none}
+}
+@media(max-width:385px){
+  .hero-links .faculty svg{display:none}.hero-links a,.hero-links .go{padding:12px 8px;gap:6px}.mast .inner{gap:10px}.mast .hamb{font-size:14px;padding:8px 10px}
+}
+@media(max-width:335px){
+  .hero-links .go svg{display:none}.hero-links{gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.sample,.portray,.hero-links a{transition:none!important;transform-origin:center}}
+@media print{.mast,.hero,.jump{display:none}}
+
+</style></head><body id="top">
+<a class="jump" href="#main">К содержанию</a>
+<header class="mast">
+  <div class="inner">
+    <a class="signature" href="#top" aria-label="Мастерская Ивана Родионова. На главную">
+      <svg width="52" height="52" viewBox="0 0 52 52" aria-hidden="true" fill="none">
+        <path fill="#103f42" d="M24.5 1.2 4 13v25l20.5 12V37l-9.3-5.4V19.4l9.3-5.4z"/>
+        <path fill="#16786d" d="M27.5 1.2 48 13v25L27.5 50V37l9.3-5.4V19.4l-9.3-5.4z"/>
+        <path fill="#ed9e21" d="m17.9 23 8.1-5 8.1 5v7.1L26 35l-8.1-4.9z"/>
+        <path d="M5 13.5 15 19m22 0 10-5.5M26 25v10m-8-13.7 8 4.7 8-4.7" stroke="#fcfaf2" stroke-width="2"/>
+      </svg>
+      <span>Мастерская<small>Ивана Родионова</small></span>
+    </a>
+    <button class="hamb" type="button" aria-expanded="false" aria-controls="navbox"><span>Меню</span><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 6H20M2 11H20M2 16H20"/></svg></button>
+    <nav id="navbox" aria-label="Разделы сайта">
+      <a href="#about">Обо мне</a>
+      <details>
+        <summary>Ученикам</summary>
+        <div><a href="#craft">Художественный труд</a><a href="#drawing">Черчение</a><a href="#gallery">Работы учеников</a></div>
+      </details>
+      <details>
+        <summary>Педагогам</summary>
+        <div><a href="#methods">Методическая копилка</a><a href="#publications">Авторские работы</a><a href="#ai">ИИ для педагогов</a></div>
+      </details>
+      <a href="#gallery">Галерея</a>
+      <details>
+        <summary>Достижения</summary>
+        <div><a href="#work">Результаты конкурсов</a><a href="#awards">Дипломы и сертификаты</a></div>
+      </details>
+      <a class="contact-link" href="#contact">Контакты <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M4 16 16 4M5 4h11v11"/></svg></a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="name">
+  <div class="inner canvas">
+    <div class="headline">
+      <div class="profession"><svg aria-hidden="true" width="41" height="18" viewBox="0 0 41 18"><path fill="#eba225" d="m0 3.3 1.8-1 27.8-.8 9.7 5.9-9.2 6.7L.8 15z"/><path fill="#133f40" d="m35 5 5 2.3-4.8 3.3z"/><path d="M2 6.5 28 6M2 11l26-.5" stroke="#b8731a"/></svg>Учитель художественного труда</div>
+      <h1 id="name">Иван Александрович <span>Родионов<svg aria-hidden="true" viewBox="0 0 468 26" preserveAspectRatio="none"><path d="M1 16Q118 -1 282 3Q404 3 466 16L444 15 452 18Q362 9 288 11Q322 10 400 17Q220 7 68 22L74 20 19 25 34 21 4 23Z" fill="#f2b139"/><path d="M25 23Q210 0 420 14M39 13Q195 -7 413 9" stroke="#ee9e23" stroke-width="1.5" fill="none"/></svg></span></h1>
+    </div>
+    <div class="credentials">
+      <p class="qual"><span>Магистр педагогических наук</span><i aria-hidden="true"></i><span>Педагог-исследователь</span></p>
+      <ul class="schools">
+        <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21V9l9-5 9 5v12M1 21h22M10 21v-6h4v6M6.5 12v1m11-1v1m-11 3v1m11-1v1M12 4V1h4M13.4 10a1.4 1.4 0 1 1-2.8 0 1.4 1.4 0 1 1 2.8 0Z"/></svg><span>Общеобразовательная школа №23 им. М.Козыбаева города Костаная</span></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 21h20M4 21V9h4m0 12V3h12v18M11.5 7h1m3 0h1m-5 4h1m3 0h1m-5 4h1m3 0h1m-3.5 6v-3h2v3"/></svg><span>Частная школа Olzha High School</span></li>
+      </ul>
+      <div class="hero-links">
+        <a href="#craft" class="go">К занятиям <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg></a>
+        <a href="#methods" class="faculty"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 5 4 2 4.5v14c3-.5 7-.5 10 1.5 3-2 7-2 10-1.5v-14C19 4 15 4 12 6v14"/></svg>Материалы для коллег</a>
+      </div>
+    </div>
+    <div class="desk">
+      <img class="tools" src="media/workbench.webp" width="1402" height="1122" alt="" fetchpriority="high">
+      <a href="#about" class="portray" aria-label="Об Иване Александровиче Родионове">
+        <img src="media/ivan.jpg" alt="Иван Александрович Родионов" width="1254" height="1254" fetchpriority="high">
+      </a>
+      <a href="#gallery" class="sample" aria-label="Работы учеников. Открыть галерею">
+        <img src="media/work5.jpg" alt="Деревянное панно с силуэтом волка" width="1200" height="668">
+        <span>Работы учеников <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21Q11 11 20 4M5 4Q14 5 20 4L19 17" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
 <section id="drawing"><p class="tag">Для учеников</p><h2>Школьный курс черчения</h2><div class="tiles"><a href="https://ivanrodionoff-design.github.io/cherchenie/section-0.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><path fill-rule="evenodd" d="M22 107H162L22 17Z M42 89V54L97 89Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><path d="M31 107v-10" fill="none" stroke="#133e50" stroke-width="1"/><path d="M40 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M49 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M58 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M67 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M76 107v-10" fill="none" stroke="#133e50" stroke-width="1"/><path d="M85 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M94 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M103 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M112 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M121 107v-10" fill="none" stroke="#133e50" stroke-width="1"/><path d="M130 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M88 90Q136 118 188 86" fill="none" stroke="#16847f" stroke-width="1.6"/><path d="M132 26L97 86L90 98L92 83L121 21Z" fill="#ffffff" stroke="#133e50" stroke-width="2"/><path d="M129 26L162 89L173 98L169 84L139 21Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M126 19V7H135V19Z" fill="#133e50" stroke="#133e50" stroke-width="2"/><circle cx="130" cy="24" r="11" fill="#16847f"/><circle cx="130" cy="24" r="4" fill="#ffffff"/><path d="M112 65H151M130 60V70" fill="none" stroke="#133e50" stroke-width="2"/></svg>Введение</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-1.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><path d="M14 46L56 23L99 46L56 69Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><path d="M14 46L56 69V108L14 85Z" fill="#16847f" stroke="#133e50" stroke-width="2"/><path d="M56 69L99 46V85L56 108Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M99 46L121 24M99 85L121 63" fill="none" stroke="#16847f" stroke-width="1"/><path d="M125 12H165V52H125ZM171 12H211V52H171ZM125 68H165V108H125Z" fill="#ffffff" stroke="#133e50" stroke-width="2"/><path d="M125 12H165V52H125Z" fill="#16847f" stroke="#133e50" stroke-width="2"/><path d="M171 12H211V52H171Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M125 68H165V108H125Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><g stroke-dasharray="9 3 2 3"><path d="M125 52V68M165 52V68M165 12H171M165 52H171" fill="none" stroke="#16847f" stroke-width="1"/></g></svg>Проецирование</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-2.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><path d="M30 38H170V108H30Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><circle cx="65" cy="73" r="18" fill="#ffffff"/><circle cx="135" cy="73" r="18" fill="#ffffff"/><g stroke-dasharray="9 3 2 3"><path d="M18 73H184M65 46V100M135 46V100" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M30 33V10M170 33V10M30 18H82M118 18H170M179 38H202M179 108H202M195 38V61M195 85V108" fill="none" stroke="#133e50" stroke-width="1"/><path d="M30 18l10 -3v6ZM170 18l-10 -3v6ZM195 38l-3 9h6ZM195 108l-3 -9h6Z" fill="#f5b449" stroke="#133e50" stroke-width="1"/><text x="100" y="23" fill="#133e50" stroke="none" font-size="13" font-family="DejaVu Sans" text-anchor="middle">100</text><text x="195" y="78" fill="#133e50" stroke="none" font-size="13" font-family="DejaVu Sans" text-anchor="middle">50</text></svg>Чтение чертежей</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-3.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><defs><pattern id="h" patternUnits="userSpaceOnUse" width="7" height="7"><rect stroke="none" width="7" height="7" fill="#bfe4df" /><path d="M0 7L7 0" fill="none" stroke="#16847f" stroke-width="1.2"/></pattern></defs><circle cx="54" cy="60" r="42" fill="url(#h)"/><circle cx="54" cy="60" r="20" fill="#ffffff"/><g stroke-dasharray="9 3 2 3"><path d="M5 60H104M54 8V112" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M119 18H201V40H119ZM119 80H201V102H119Z" fill="url(#h)" stroke="#133e50" stroke-width="2"/><g stroke-dasharray="9 3 2 3"><path d="M109 60H211" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M119 40H201M119 80H201" fill="none" stroke="#d88b1d" stroke-width="2.5"/></svg>Сечения и разрезы</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-4.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><g stroke-dasharray="9 3 2 3"><path d="M8 60H214" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M14 35L22 25H41V95H22L14 85Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M14 35H41M14 85H41M22 25V35M22 85V95" fill="none" stroke="#133e50" stroke-width="1.5"/><path d="M41 44H108L112 48V72L108 76H41Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><path d="M71 48H112M71 72H112M71 44V76" fill="none" stroke="#133e50" stroke-width="1"/><path d="M128 31H138V89H128Z" fill="#16847f" stroke="#133e50" stroke-width="2"/><path d="M128 44H138M128 76H138" fill="none" stroke="#ffffff" stroke-width="1"/><path d="M158 34L166 26H194L202 34V86L194 94H166L158 86Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M158 34H202M158 86H202M166 34V86M194 34V86" fill="none" stroke="#133e50" stroke-width="1.5"/><path stroke-dasharray="4 3" d="M158 44H202M158 76H202" fill="none" stroke="#133e50" stroke-width="1"/></svg>Сборочные чертежи</a></div><p><a href="https://ivanrodionoff-design.github.io/cherchenie/">Открыть весь кабинет черчения ↗</a></p></section>
 <section id="craft"><p class="tag">Школьная мастерская</p><h2>Художественный труд</h2><div class="pair">
 <div class="card mint"><h3>Плетёная закладка · 5 класс</h3><p>Понадобятся цветная бумага двух оттенков, линейка, ножницы и клей.</p><ol><li>Вырежьте четыре полоски шириной 1 см и длиной 18 см. Скрепите их сверху бумажной перемычкой.</li><li>Проведите поперечную полоску поочерёдно над и под продольными. Следующий ряд начните снизу.</li><li>Уплотните ряды и закрепите концы. Проверьте, получился ли шахматный узор.</li></ol></div>
@@ -43,7 +228,8 @@ nav{gap:12px 18px}.years{padding:0;list-style:none}.years li{border-left:3px sol
 <div><label for="result">Готовый запрос</label><textarea id="result" readonly></textarea><button id="copy">Скопировать запрос</button><small id="status" role="status"></small></div></div></section>
 <section id="about"><p class="tag">Педагогический путь</p><h2>Обо мне</h2><div class="pair"><div class="card mint"><h3>От уроков технологии к робототехнике</h3>
 <p>В 2008 году я начал преподавать технологию в Затобольской школе-гимназии. С 2011 по 2025 год работал в школе № 17 Костаная, где вёл художественный труд и руководил кружком робототехники. Преподавал информатику и робототехнику в колледжах.</p>
-<p>С 2025 года преподаю художественный труд в школе № 23 имени М. Козыбаева. На занятиях ученики рисуют эскизы, моделируют детали и проверяют свои решения на практике. Когда мы используем нейросети, я прошу объяснить, что в предложенной модели можно изготовить и что нужно изменить.</p></div>
+<p>С 2025 года преподаю художественный труд в общеобразовательной школе №23 им. М.Козыбаева города Костаная. Также работаю учителем художественного труда в частной школе Olzha High School.</p>
+<p>Я разрабатываю учебно-методические пособия и цифровые образовательные ресурсы. На занятиях ученики рисуют эскизы, моделируют детали и проверяют свои решения на практике. Когда мы используем нейросети, я прошу объяснить, что в предложенной модели можно изготовить и что нужно изменить.</p></div>
 <div class="card"><h3>Образование</h3><ol class="years">
 <li><b>2009 · Профессиональное обучение</b>Костанайский государственный педагогический институт. Диплом с отличием.</li>
 <li><b>2012 · Юриспруденция</b>Челябинский государственный университет.</li>
@@ -66,7 +252,9 @@ nav{gap:12px 18px}.years{padding:0;list-style:none}.years li{border-left:3px sol
 <li><b>2024 · III место</b>Областной этап конкурса научных проектов «Зерде».</li>
 <li><b>2023 · II место</b>Городской конкурс «Мой Қазақстан».</li>
 <li><b>2021 · I место</b>Республиканский конкурс детских творческих работ «Қазақстан – менің мақтанышым».</li></ul></div></div></section>
-<section id="awards"><p class="tag">Профессиональное портфолио</p><h2>Дипломы и сертификаты</h2><p>Нажмите на документ, чтобы увеличить его. На сайте представлены фрагменты без подписей и регистрационных данных.</p><div class="gallery"><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award1.jpg" alt="Городской этап, Костанай"><span><em>2026 · Диплом I степени</em>Фестиваль инновационных педагогических идей</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award0.jpg" alt="Областной этап республиканского конкурса"><span><em>2026 · II место</em>Фестиваль педагогических идей</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award3.jpg" alt="Областной этап республиканского конкурса"><span><em>2026 · II место</em>Лучшая авторская программа</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award4.jpg" alt="Областной научно-практический конкурс"><span><em>2026 · Диплом II степени</em>Конкурс имени Т. Даулетбаева</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award2.jpg" alt="Областной конкурс «Өрлеу»"><span><em>2026 · Диплом III степени</em>Новый урок: педагогические идеи, инновации, ценности</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award5.jpg" alt="Региональный этап республиканского конкурса"><span><em>2025 · Сертификат участника</em>Панорама педагогических идей</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award6.jpg" alt="Дистанционный психолого-педагогический квест"><span><em>2022 · Сертификат участника</em>Формула успеха</span></button></div></section><section id="contact"><h2>Контакты</h2><p>Костанай, общеобразовательная школа № 23 имени М. Козыбаева</p><a href="https://github.com/ivanrodionoff-design">Профиль на GitHub ↗</a></section></main>
+<section id="awards"><p class="tag">Профессиональное портфолио</p><h2>Дипломы и сертификаты</h2><p>Нажмите на документ, чтобы увеличить его. На сайте представлены фрагменты без подписей и регистрационных данных.</p><div class="gallery"><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award1.jpg" alt="Городской этап, Костанай"><span><em>2026 · Диплом I степени</em>Фестиваль инновационных педагогических идей</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award0.jpg" alt="Областной этап республиканского конкурса"><span><em>2026 · II место</em>Фестиваль педагогических идей</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award3.jpg" alt="Областной этап республиканского конкурса"><span><em>2026 · II место</em>Лучшая авторская программа</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award4.jpg" alt="Областной научно-практический конкурс"><span><em>2026 · Диплом II степени</em>Конкурс имени Т. Даулетбаева</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award2.jpg" alt="Областной конкурс «Өрлеу»"><span><em>2026 · Диплом III степени</em>Новый урок: педагогические идеи, инновации, ценности</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award5.jpg" alt="Региональный этап республиканского конкурса"><span><em>2025 · Сертификат участника</em>Панорама педагогических идей</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/award6.jpg" alt="Дистанционный психолого-педагогический квест"><span><em>2022 · Сертификат участника</em>Формула успеха</span></button></div></section><section id="contact"><h2>Контакты</h2><p>Работаю учителем художественного труда в двух школах Костаная.</p>
+<ul><li>Общеобразовательная школа №23 им. М.Козыбаева города Костаная</li>
+<li>Частная школа <a href="https://yandex.kz/maps/ru/org/high_school_olzha/244911825759/" target="_blank" rel="noopener noreferrer">Olzha High School ↗</a></li></ul><a href="https://github.com/ivanrodionoff-design">Профиль на GitHub ↗</a></section></main>
 <footer>Иван Александрович Родионов · Костанай<a href="#top">Наверх ↑</a></footer>
 <script>
 const el=id=>document.getElementById(id);
@@ -100,4 +288,43 @@ get('close').onclick=()=>box.close()
 box.onkeydown=e=>{if(e.key==='ArrowRight')show(pos+1);if(e.key==='ArrowLeft')show(pos-1)}
 box.onclick=e=>{if(e.target===box)box.close()}
 })()
+</script><script>
+(() => {
+ const mast = document.querySelector('.mast')
+ const menu = mast.querySelector('.hamb')
+ const nav = document.getElementById('navbox')
+ const groups = Array.from(nav.querySelectorAll('details'))
+ const closeGroups = except => groups.forEach(d => { if (d !== except) d.open = false })
+ function close() {
+   closeGroups()
+   menu.setAttribute('aria-expanded','false')
+   mast.classList.remove('unfold')
+ }
+ menu.addEventListener('click', () => {
+   if (mast.classList.contains('unfold')) close()
+   else {
+     menu.setAttribute('aria-expanded','true')
+     mast.classList.add('unfold')
+   }
+ })
+ groups.forEach(d => d.addEventListener('toggle', () => {
+   if (d.open) closeGroups(d)
+ }))
+ document.addEventListener('click', e => {
+   if (!mast.contains(e.target) || e.target.closest('a')) close()
+   else if (!e.target.closest('details')) closeGroups()
+ })
+ document.addEventListener('focusin', e => {
+   if (!mast.contains(e.target)) close()
+   else closeGroups(e.target.closest('details'))
+ })
+ document.addEventListener('keydown', e => {
+   if (e.key !== 'Escape') return
+   const group = groups.find(d => d.open)
+   if (group) { group.open = false; group.querySelector('summary').focus() }
+   else if (mast.classList.contains('unfold')) { close(); menu.focus() }
+ })
+ window.matchMedia('(max-width: 960px)').addEventListener('change', close)
+})()
+
 </script></body></html>
