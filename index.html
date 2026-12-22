@@ -275,6 +275,196 @@ html{overflow-x:clip}
 #methods .mk-content summary{cursor:pointer;color:var(--mk-rich);font-weight:700}
 #methods .mk-content details>p{margin-top:12px}
 
+#craft{font:400 16px/1.5 var(--ui);--ws-deep:#103e40;--ws-leaf:#006d65;--ws-border:#cddbd1;--ws-gold:#f4b539;--ws-sky:#ecf5ef;color:var(--ws-deep);scroll-margin-top:10px}
+#craft [hidden]{display:none!important}
+#craft p,#craft ol,#craft h2,#craft h3,#craft h4{margin:0;text-align:left}
+#craft button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-width:0;color:inherit;font:700 15px/1.3 var(--ui);border:1px solid var(--ws-border);border-radius:11px;background:#fff;padding:12px 15px;min-height:44px;touch-action:manipulation;cursor:pointer;transition:background-color .16s,border-color .16s,box-shadow .16s}
+#craft button:not(:disabled):hover{border-color:var(--ws-leaf);background:#f1f8f4}
+#craft button:disabled{opacity:.48;cursor:default}
+#craft button:focus-visible,#craft input:focus-visible,#craft .ws-scroll:focus-visible{outline:3px solid #d6821c;outline-offset:3px}
+#craft .ws-ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;flex:none}
+#craft .ws-label{color:#91421c;letter-spacing:.155em;font-size:12px;font-weight:700;display:flex;align-items:center;gap:11px;text-transform:uppercase}
+#craft .ws-label:before{content:"";width:32px;height:3px;background:var(--ws-gold)}
+#craft .ws-head{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:29px}
+#craft h2{font:700 clamp(33px,3.8vw,52px)/1.16 var(--ui);letter-spacing:-.056em;margin-top:7px}
+#craft h2 span{position:relative;color:var(--ws-leaf);display:inline-block}
+#craft h2 svg{position:absolute;left:0;width:100%;height:.21em;bottom:-.12em}
+#craft .ws-intro{max-width:395px;color:#425f5b;font-size:16px;padding-bottom:3px;line-height:1.55}
+#craft #ws-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:16px}
+#craft #ws-tabs button{padding:12px 7%;justify-content:flex-start;gap:7%;font-size:clamp(15px,1.36vw,18px);text-align:left;letter-spacing:-.024em;border-radius:14px}
+#craft #ws-tabs button span{display:block}
+#craft #ws-tabs small{display:block;margin:0 0 3px;font-size:13px;font-weight:400;letter-spacing:0;color:#42615f}
+#craft #ws-tabs canvas{width:clamp(37px,3.65vw,49px);height:auto;flex:none;filter:drop-shadow(1px 2px 1px #2b231425)}
+#craft #ws-tabs button[aria-pressed=true],#craft .ws-primary,#craft .ws-view button[aria-pressed=true],#craft #ws-mirror[aria-pressed=true]{color:white;background:var(--ws-deep);border-color:var(--ws-deep)}
+#craft #ws-tabs button[aria-pressed=true] small{color:#ffda8b}
+#craft #ws-tabs button[aria-pressed=true] canvas{filter:drop-shadow(0 0 1px #fff8cc)}
+#craft .ws-work{display:grid;grid-template-columns:minmax(0,1.23fr) minmax(416px,1fr);border:1px solid #cedbd4;background:white;border-radius:22px;overflow:hidden;box-shadow:0 7px 20px #334b3f08}
+#craft .ws-desk{background:#faf6ef url('media/workbench.webp') center center / cover no-repeat;position:relative;isolation:isolate;display:flex;flex-direction:column;padding:20px;align-items:center;justify-content:flex-end;min-height:clamp(485px,40vw,559px);border-right:1px solid #e5e2d9;overflow:hidden}
+#craft .ws-sheet{width:59%;height:75%;max-width:88%;position:absolute;top:7.2%;left:47.8%;transform:translateX(-50%) rotate(-5.5deg);box-shadow:1px 1px 2px #28180651,6px 15px 27px #1028233d;display:flex;flex-direction:column;align-items:center;justify-content:center;background-color:#fffdf7;background-image:linear-gradient(#0b5c6110 1px,transparent 1px),linear-gradient(90deg,#0b5c6110 1px,transparent 1px);background-size:20px 20px;border:1px solid #d3cfc1;container-type:size}
+#craft .ws-sheet:before{content:"";position:absolute;width:37%;height:8%;left:31%;top:-3%;background:repeating-linear-gradient(97deg,#eac07666 0 1px,transparent 1px 4px),#f3cd83dc;clip-path:polygon(0 0,100% 0,98% 16%,100% 32%,98% 51%,100% 63%,98% 80%,100% 100%,0 100%,2% 87%,0 71%,2% 59%,0 44%,2% 30%,0 21%,2% 9%);transform:rotate(2deg)}
+#craft #ws-model{display:block;max-width:94%;width:94%;height:82%;object-fit:contain;position:absolute;top:47%;left:50%;transform:translate(-50%,-50%);filter:drop-shadow(2px 4px 3px #2d170929)}
+#craft .ws-sheet.ws-outline #ws-model{filter:none}
+#craft .ws-size{position:absolute;left:11%;bottom:3.5%;width:78%;font:700 clamp(18px,6.8cqw,30px)/1 Lettering,cursive;color:#155555;display:flex;justify-content:center;align-items:center;gap:4%}
+#craft .ws-size i{height:1px;background:#224f528c;flex:1;position:relative}
+#craft .ws-size i:after{position:absolute;content:"";height:13px;width:1px;background:#224f528c;top:-6px;left:0}
+#craft .ws-size i:last-child:after{left:auto;right:0}
+#craft .ws-view{display:flex;gap:4px;align-items:center;width:max-content;background:#fff;padding:4px;border:1px solid #d1dbd1;border-radius:99px;box-shadow:1px 4px 14px #133b3526;z-index:1}
+#craft .ws-view button{font-size:14px;padding:9px 16px;min-height:38px;border-radius:99px;border:0;gap:8px}
+#craft .ws-view svg{width:17px;height:17px}
+#craft .ws-right{align-self:center;padding:clamp(24px,3vw,43px);min-width:0}
+#craft .ws-title{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#craft .ws-title h3,#craft .ws-dialog-top h3{font:700 clamp(24px,2.1vw,30px)/1.2 var(--ui);letter-spacing:-.04em}
+#craft .ws-shuffle{flex:none;min-height:37px;padding:7px 11px;font-size:13px;gap:6px;border:0;background:#fff0cf;color:#614010}
+#craft .ws-shuffle:hover{background:#ffe1a4}
+#craft .ws-shuffle svg{width:17px;height:17px}
+#craft #ws-brief{color:#415e5c;margin-top:11px;font-size:15px;line-height:1.6}
+#craft .ws-control{margin-top:22px}
+#craft .ws-meta{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:9px}
+#craft .ws-meta span{font-size:14px;color:#3f615d}
+#craft #ws-patterns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.8fr);gap:9px}
+#craft #ws-patterns button{border-radius:10px;padding:7px;min-height:61px;gap:7px}
+#craft #ws-patterns canvas{width:44px;height:44px;max-width:100%;object-fit:contain}
+#craft #ws-edit{font-size:14px;color:var(--ws-leaf);border:1.5px dashed #88a79e}
+#craft #ws-patterns button[aria-pressed=true]{border:1px solid var(--ws-leaf);box-shadow:inset 0 0 0 1.5px var(--ws-leaf);background:var(--ws-sky)}
+#craft #ws-colors{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+#craft #ws-colors button{border-radius:10px;padding:3px;min-height:45px}
+#craft #ws-colors button[aria-pressed=true]{border-color:var(--ws-leaf);box-shadow:0 0 0 1px var(--ws-leaf)}
+#craft #ws-colors i{width:100%;height:34px;border-radius:6px;display:flex;align-items:center;padding-left:10%;box-shadow:inset 0 0 0 1px #543a2018}
+#craft #ws-colors svg{width:16px;height:16px;stroke-width:3px}
+#craft #ws-colors button[aria-pressed=false] svg{visibility:hidden}
+#craft .ws-actions{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#craft .ws-actions button{min-height:50px}
+#craft button.ws-primary:hover{background:#006c65;color:white}
+#craft button.ws-primary svg{color:#ffce68}
+#craft #ws-done{color:#486462;font-size:13px;margin-top:11px;line-height:1.5}
+#craft .ws-sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+#craft #ws-dialog{background:#fffdfa;display:none;width:min(94vw,730px);padding:0;border-radius:19px;max-height:94vh;max-height:94dvh;overflow:hidden;box-shadow:0 10px 60px #071f1e66;color:var(--ws-deep);margin:auto}
+#craft #ws-dialog[open]{display:flex;flex-direction:column}
+#craft #ws-dialog::backdrop{background:#032629ce}
+#craft .ws-dialog-top,#craft .ws-dialog-end,#craft .ws-check-top,#craft .ws-edit-tools{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#craft .ws-dialog-top,#craft .ws-dialog-end{padding:20px 26px;flex:none}
+#craft .ws-dialog-top{border-bottom:1px solid var(--ws-border)}
+#craft .ws-dialog-top h3{font-size:25px;margin-top:5px}
+#craft .ws-dialog-end{border-top:1px solid var(--ws-border);padding-block:14px}
+#craft .ws-dialog-end p{font-size:14px;color:#7f4114}
+#craft .ws-dialog-end button{flex:none}
+#craft .ws-scroll{overflow:auto;overscroll-behavior:contain;padding:20px 26px 24px}
+#craft .ws-scroll h4{font-size:17px;margin-bottom:5px}
+#craft .ws-scroll p{font-size:15px;color:#3b5854}
+#craft .ws-icon{width:42px;padding:0;border-radius:50%;min-height:42px;flex:none}
+#craft .ws-check-top{margin:21px 0 10px}
+#craft .ws-check-top h4{margin:0}
+#craft #ws-counter{color:var(--ws-leaf);font-size:14px;font-weight:700;white-space:nowrap}
+#craft #ws-steps{padding:0;list-style:none}
+#craft #ws-steps label{display:flex;align-items:flex-start;gap:12px;font-size:15px;font-weight:400;border:1px solid var(--ws-border);border-radius:10px;padding:13px 16px;cursor:pointer;margin:0}
+#craft #ws-steps label:has(input:checked){background:var(--ws-sky)}
+#craft #ws-steps input{width:19px;height:19px;margin:2px 0 0;accent-color:var(--ws-leaf);flex:none}
+#craft .ws-check-card{margin:16px 0;padding:15px 17px;border-radius:12px;background:#fff1d5}
+#craft .ws-edit-wrap{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);gap:23px;margin-top:17px;align-items:center}
+#craft .ws-edit-tools{margin-bottom:11px}
+#craft #ws-mirror{font-size:14px;min-height:42px;padding:6px 14px}
+#craft #ws-draw{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));grid-template-rows:repeat(var(--rows),1fr);width:100%;aspect-ratio:var(--cols)/var(--rows);margin:auto;border:1px solid #38565833;touch-action:none;user-select:none;-webkit-user-select:none;position:relative}
+#craft #ws-draw.ws-long{width:54%;aspect-ratio:4/8}
+#craft #ws-draw.ws-mirrored:after{position:absolute;content:"";left:50%;top:0;height:100%;border-left:1px dashed #fff9;pointer-events:none;box-shadow:1px 0 #122f3555}
+#craft #ws-draw button{border:0;border-radius:0;min-height:0;min-width:0;transition:none;touch-action:none;padding:0;background:var(--empty);box-shadow:inset 0 0 0 .55px #fff9ee88}
+#craft #ws-draw button[aria-pressed=true]{background:var(--paint)}
+#craft #ws-draw button:hover{box-shadow:inset 0 0 0 1px #86501e}
+#craft #ws-draw button:focus-visible{z-index:2;outline-color:#ef872d;outline-offset:-2px}
+#craft .ws-mini{background:#f6f2e8;border:1px solid var(--ws-border);padding:12px;border-radius:12px;margin-bottom:13px}
+#craft #ws-demo{display:block;width:100%;max-height:278px;object-fit:contain;filter:drop-shadow(1px 3px 2px #24100726)}
+#craft #ws-draw-info{font-size:14px}
+@media(max-width:1050px){
+ #craft .ws-head{flex-wrap:wrap;gap:12px;margin-bottom:21px}
+ #craft .ws-intro{max-width:100%}
+ #craft #ws-tabs button{padding:10px 5%;font-size:15px;gap:6%}
+ #craft #ws-tabs{gap:7px}
+ #craft .ws-work{grid-template-columns:minmax(0,1.03fr) minmax(390px,1fr)}
+ #craft .ws-right{padding:23px}
+ #craft .ws-sheet{width:70%;height:72%;top:9%}
+ #craft .ws-actions button{padding-inline:9px}
+ #craft .ws-shuffle{padding:9px}
+ #craft .ws-shuffle span{display:none}
+}
+@media(max-width:865px){
+ #craft .ws-work{grid-template-columns:1fr}
+ #craft .ws-desk{border-right:0;border-bottom:1px solid #e5e2d9;min-height:0;height:clamp(300px,64vw,454px);padding:14px;background-position:center 49%}
+ #craft .ws-sheet{width:52%;height:73%;top:7.7%}
+ #craft .ws-right{padding:22px 27px}
+ #craft #ws-tabs button{flex-direction:column;gap:3px;text-align:center;padding:9px 3px}
+ #craft #ws-tabs small{margin:1px 0;font-size:13px}
+ #craft #ws-tabs b{font-size:14px}
+ #craft .ws-control{margin-top:16px}
+ #craft .ws-actions{margin-top:19px}
+ #craft .ws-shuffle span{display:inline}
+ #craft .ws-shuffle{padding:8px 13px}
+}
+@media(max-width:610px){
+ #craft .ws-head{gap:10px;margin-bottom:16px}
+ #craft h2{font-size:clamp(25px,7.23vw,38px)}
+ #craft .ws-intro{font-size:14px}
+ #craft .ws-label{font-size:11px}
+ #craft #ws-tabs{margin-bottom:10px;gap:5px}
+ #craft #ws-tabs b{display:none}
+ #craft #ws-tabs small{font-size:12px;font-weight:700}
+ #craft #ws-tabs canvas{width:min(9vw,39px)}
+ #craft #ws-tabs button{padding:8px 2px;gap:5px;border-radius:11px}
+ #craft .ws-desk{height:clamp(270px,80vw,395px);padding:10px}
+ #craft .ws-sheet{width:60%;height:72%;top:7%;background-size:13px 13px}
+ #craft .ws-view{padding:3px}
+ #craft .ws-view button{font-size:13px;gap:6px;min-height:34px;padding:7px 13px}
+ #craft .ws-work{border-radius:15px}
+ #craft .ws-right{padding:17px}
+ #craft .ws-title h3,#craft .ws-dialog-top h3{font-size:21px}
+ #craft #ws-brief{font-size:14px;margin-top:6px;line-height:1.5}
+ #craft .ws-shuffle{font-size:12px;padding:8px;gap:5px;min-height:34px}
+ #craft .ws-control{margin-top:15px}
+ #craft .ws-meta{margin-bottom:6px;font-size:15px}
+ #craft #ws-patterns{gap:6px;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.95fr)}
+ #craft #ws-patterns button{min-height:52px;padding:6px;gap:6px}
+ #craft #ws-patterns canvas{width:36px;height:36px}
+ #craft #ws-edit{font-size:13px}
+ #craft #ws-edit svg{width:16px}
+ #craft #ws-colors{gap:7px}
+ #craft #ws-colors i{height:33px}
+ #craft .ws-actions{gap:7px}
+ #craft .ws-actions button{font-size:13px;gap:7px;padding:10px 5px;min-height:46px}
+ #craft .ws-actions svg{width:17px}
+ #craft #ws-done{font-size:12px}
+ #craft #ws-dialog{width:96vw;max-height:96vh;max-height:96dvh;border-radius:14px}
+ #craft .ws-dialog-top,#craft .ws-dialog-end,#craft .ws-scroll{padding:13px 16px}
+ #craft .ws-dialog-top .ws-label{font-size:10px;letter-spacing:.1em}
+ #craft .ws-dialog-top .ws-label:before{width:19px}
+ #craft .ws-dialog-end p{font-size:12px}
+ #craft .ws-dialog-end button{padding:9px 10px;gap:6px;font-size:13px}
+ #craft .ws-scroll p,#craft #ws-steps label{font-size:14px}
+ #craft .ws-edit-wrap{display:flex;flex-direction:column;align-items:stretch;gap:9px;margin-top:12px}
+ #craft .ws-editor-right{display:flex;align-items:center;gap:12px;order:-1}
+ #craft .ws-mini{padding:5px;flex:none;width:28%;margin:0}
+ #craft #ws-demo{max-height:90px}
+ #craft #ws-draw-info{font-size:13px}
+ #craft .ws-edit-tools{margin:2px auto 9px}
+ #craft #ws-draw{max-width:min(100%,43vh)}
+ #craft #ws-draw.ws-long{width:71%;height:min(410px,48vh);min-height:352px}
+ #craft #ws-draw.ws-long button{min-height:0}
+}
+@media(max-width:365px){
+ #craft #ws-tabs small{font-size:11px}
+ #craft .ws-shuffle span{display:none}
+ #craft .ws-actions button{font-size:12px}
+ #craft #ws-edit svg{display:none}
+ #craft .ws-right{padding:14px}
+ #craft .ws-dialog-end button svg{display:none}
+}
+@media(prefers-reduced-motion:reduce){#craft button{transition:none}}
+@media print{#craft .ws-js,#craft #ws-dialog{display:none!important}#craft #ws-original[hidden]{display:block!important}#craft .ws-intro{display:none}}
+
+#craft #ws-original{max-width:850px}
+#craft #ws-original article{padding:22px 0;border-bottom:1px solid #aec8be;break-inside:avoid}
+#craft #ws-original article>div{display:flex;align-items:center;gap:15px;margin-bottom:12px}
+#craft #ws-original ol{margin:10px auto}
+#craft #ws-original .ws-tip{margin:10px 0;padding:14px;background:#fff1c7;border-radius:10px}
+@media print{#craft #ws-original .ws-tip{display:none}}
+
 </style></head><body id="top">
 <a class="jump" href="#main">К содержанию</a>
 <header class="mast">
@@ -339,9 +529,699 @@ html{overflow-x:clip}
   </div>
 </section>
 <section id="drawing"><p class="tag">Для учеников</p><h2>Школьный курс черчения</h2><div class="tiles"><a href="https://ivanrodionoff-design.github.io/cherchenie/section-0.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><path fill-rule="evenodd" d="M22 107H162L22 17Z M42 89V54L97 89Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><path d="M31 107v-10" fill="none" stroke="#133e50" stroke-width="1"/><path d="M40 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M49 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M58 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M67 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M76 107v-10" fill="none" stroke="#133e50" stroke-width="1"/><path d="M85 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M94 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M103 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M112 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M121 107v-10" fill="none" stroke="#133e50" stroke-width="1"/><path d="M130 107v-5" fill="none" stroke="#133e50" stroke-width="1"/><path d="M88 90Q136 118 188 86" fill="none" stroke="#16847f" stroke-width="1.6"/><path d="M132 26L97 86L90 98L92 83L121 21Z" fill="#ffffff" stroke="#133e50" stroke-width="2"/><path d="M129 26L162 89L173 98L169 84L139 21Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M126 19V7H135V19Z" fill="#133e50" stroke="#133e50" stroke-width="2"/><circle cx="130" cy="24" r="11" fill="#16847f"/><circle cx="130" cy="24" r="4" fill="#ffffff"/><path d="M112 65H151M130 60V70" fill="none" stroke="#133e50" stroke-width="2"/></svg>Введение</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-1.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><path d="M14 46L56 23L99 46L56 69Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><path d="M14 46L56 69V108L14 85Z" fill="#16847f" stroke="#133e50" stroke-width="2"/><path d="M56 69L99 46V85L56 108Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M99 46L121 24M99 85L121 63" fill="none" stroke="#16847f" stroke-width="1"/><path d="M125 12H165V52H125ZM171 12H211V52H171ZM125 68H165V108H125Z" fill="#ffffff" stroke="#133e50" stroke-width="2"/><path d="M125 12H165V52H125Z" fill="#16847f" stroke="#133e50" stroke-width="2"/><path d="M171 12H211V52H171Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M125 68H165V108H125Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><g stroke-dasharray="9 3 2 3"><path d="M125 52V68M165 52V68M165 12H171M165 52H171" fill="none" stroke="#16847f" stroke-width="1"/></g></svg>Проецирование</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-2.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><path d="M30 38H170V108H30Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><circle cx="65" cy="73" r="18" fill="#ffffff"/><circle cx="135" cy="73" r="18" fill="#ffffff"/><g stroke-dasharray="9 3 2 3"><path d="M18 73H184M65 46V100M135 46V100" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M30 33V10M170 33V10M30 18H82M118 18H170M179 38H202M179 108H202M195 38V61M195 85V108" fill="none" stroke="#133e50" stroke-width="1"/><path d="M30 18l10 -3v6ZM170 18l-10 -3v6ZM195 38l-3 9h6ZM195 108l-3 -9h6Z" fill="#f5b449" stroke="#133e50" stroke-width="1"/><text x="100" y="23" fill="#133e50" stroke="none" font-size="13" font-family="DejaVu Sans" text-anchor="middle">100</text><text x="195" y="78" fill="#133e50" stroke="none" font-size="13" font-family="DejaVu Sans" text-anchor="middle">50</text></svg>Чтение чертежей</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-3.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><defs><pattern id="h" patternUnits="userSpaceOnUse" width="7" height="7"><rect stroke="none" width="7" height="7" fill="#bfe4df" /><path d="M0 7L7 0" fill="none" stroke="#16847f" stroke-width="1.2"/></pattern></defs><circle cx="54" cy="60" r="42" fill="url(#h)"/><circle cx="54" cy="60" r="20" fill="#ffffff"/><g stroke-dasharray="9 3 2 3"><path d="M5 60H104M54 8V112" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M119 18H201V40H119ZM119 80H201V102H119Z" fill="url(#h)" stroke="#133e50" stroke-width="2"/><g stroke-dasharray="9 3 2 3"><path d="M109 60H211" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M119 40H201M119 80H201" fill="none" stroke="#d88b1d" stroke-width="2.5"/></svg>Сечения и разрезы</a><a href="https://ivanrodionoff-design.github.io/cherchenie/section-4.html?v=f3288dac"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="220" height="120" viewBox="0 0 220 120" stroke="#133e50" stroke-width="2" stroke-linejoin="round"><g stroke-dasharray="9 3 2 3"><path d="M8 60H214" fill="none" stroke="#16847f" stroke-width="1"/></g><path d="M14 35L22 25H41V95H22L14 85Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M14 35H41M14 85H41M22 25V35M22 85V95" fill="none" stroke="#133e50" stroke-width="1.5"/><path d="M41 44H108L112 48V72L108 76H41Z" fill="#bfe4df" stroke="#133e50" stroke-width="2"/><path d="M71 48H112M71 72H112M71 44V76" fill="none" stroke="#133e50" stroke-width="1"/><path d="M128 31H138V89H128Z" fill="#16847f" stroke="#133e50" stroke-width="2"/><path d="M128 44H138M128 76H138" fill="none" stroke="#ffffff" stroke-width="1"/><path d="M158 34L166 26H194L202 34V86L194 94H166L158 86Z" fill="#f5b449" stroke="#133e50" stroke-width="2"/><path d="M158 34H202M158 86H202M166 34V86M194 34V86" fill="none" stroke="#133e50" stroke-width="1.5"/><path stroke-dasharray="4 3" d="M158 44H202M158 76H202" fill="none" stroke="#133e50" stroke-width="1"/></svg>Сборочные чертежи</a></div><p><a href="https://ivanrodionoff-design.github.io/cherchenie/">Открыть весь кабинет черчения ↗</a></p></section>
-<section id="craft"><p class="tag">Школьная мастерская</p><h2>Художественный труд</h2><div class="pair">
-<div class="card mint"><h3>Плетёная закладка · 5 класс</h3><p>Понадобятся цветная бумага двух оттенков, линейка, ножницы и клей.</p><ol><li>Вырежьте четыре полоски шириной 1 см и длиной 18 см. Скрепите их сверху бумажной перемычкой.</li><li>Проведите поперечную полоску поочерёдно над и под продольными. Следующий ряд начните снизу.</li><li>Уплотните ряды и закрепите концы. Проверьте, получился ли шахматный узор.</li></ol></div>
-<div class="card sand"><h3>Эскиз брелока «Торсық» · 8 класс</h3><p>Задача — передать силуэт традиционного сосуда в миниатюре. Работайте с бумагой и карандашом.</p><ol><li>Сложите лист пополам. От сгиба нарисуйте половину силуэта с горлышком и закруглённым боковым выступом.</li><li>Вырежьте контур, оставив сгиб целым. Разверните шаблон и обозначьте место крепления кольца.</li><li>Впишите орнамент в контур. Оставьте свободную полосу по краю для шва.</li></ol></div></div></section>
+<section id="craft" aria-labelledby="ws-name">
+<div class="ws-head">
+ <div><p class="ws-label">Школьная мастерская</p>
+ <h2 id="ws-name">Художественный <span>труд<svg viewBox="0 0 168 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9Q64 -4 168 6L156 8L161 10Q84 5 6 12L12 8Z" fill="#ecab35"/></svg></span></h2></div>
+ <p class="ws-intro">Выбери класс, придумай узор и скачай свой эскиз с шаблоном для работы на уроке.</p>
+</div>
+<div class="ws-js" hidden>
+<div id="ws-tabs" role="group" aria-label="Проект по классу"></div>
+<div class="ws-work">
+ <div class="ws-desk">
+  <div class="ws-sheet">
+    <canvas id="ws-model" width="850" height="825" role="img"></canvas>
+    <div class="ws-size" aria-hidden="true"><i></i><span></span><i></i></div>
+  </div>
+  <div class="ws-view" role="group" aria-label="Вид эскиза">
+    <button type="button" data-view="model" aria-pressed="true"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7 2 2 6 2 12S7 22 12 22C16 22 16 19 14 17Q12 14 16 14H19C24 14 23 2 12 2ZM7 10a.7 .7 0 1 1 0 .1M11 7a.7 .7 0 1 1 0 .1M16 8a.7 .7 0 1 1 0 .1M7 15a.7 .7 0 1 1 0 .1"/></svg> В цвете</button>
+    <button type="button" data-view="line" aria-pressed="false"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6v-3h3M10 3h4M18 3h3v3M21 10v4M21 18v3h-3M14 21h-4M6 21h-3v-3M3 14v-4M8 12l4-4 4 4-4 4Z"/></svg> Контур</button>
+  </div>
+ </div>
+ <div class="ws-right">
+   <div class="ws-title"><h3 id="ws-product"></h3><button type="button" class="ws-shuffle" id="ws-shuffle" title="Другой вариант узора и цвета"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h3c5 0 6 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-4M14 9q2-3 4-3h3m-3-3 3 3-3 3"/></svg> <span>Ещё идея</span></button></div>
+   <p id="ws-brief"></p>
+   <div class="ws-control">
+     <div class="ws-meta"><b id="ws-pattern-title">Узор</b><span id="ws-pattern-name"></span></div>
+     <div id="ws-patterns" role="group" aria-labelledby="ws-pattern-title">
+       <button type="button" data-pattern="0"><canvas aria-hidden="true" width="125" height="125"></canvas></button>
+       <button type="button" data-pattern="1"><canvas aria-hidden="true" width="125" height="125"></canvas></button>
+       <button type="button" data-pattern="2"><canvas aria-hidden="true" width="125" height="125"></canvas></button>
+       <button type="button" id="ws-edit" aria-haspopup="dialog"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3q1-1 2 0l2 2q1 1 0 2L8 20 3 21ZM14 6l4 4M4 16l4 4M13 20h8"/></svg> Свой узор</button>
+     </div>
+   </div>
+   <div class="ws-control">
+     <div class="ws-meta"><b id="ws-color-title">Палитра</b><span id="ws-palette-name"></span></div>
+     <div id="ws-colors" role="group" aria-labelledby="ws-color-title"></div>
+   </div>
+   <div class="ws-actions"><button type="button" id="ws-pdf" class="ws-primary"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Скачать PDF</button>
+    <button type="button" id="ws-how" aria-haspopup="dialog"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-6-2-10 1v14"/></svg> Как сделать</button>
+   </div>
+   <p id="ws-done" role="status">На листе А4 — эскиз, шаблон и четыре шага работы.</p>
+   <div id="ws-live" class="ws-sr" role="status"></div>
+ </div>
+</div>
+</div>
+<div id="ws-original"><p class="ws-tip">Для рисования и скачивания шаблонов открой сайт в браузере с включённым JavaScript.</p><article><div><h3>5 класс · Плетёная закладка</h3></div><p>Светлая и тёмная цветная бумага, линейка, карандаш, ножницы и клей.</p><ol><li>Вырежи четыре светлые полоски 1 × 18 см. Из тёмной бумаги сделай 16 полосок 1 × 4 см и две такие же перемычки.</li><li>Положи длинные полоски рядом и скрепи их сверху одной перемычкой.</li><li>Плети сверху вниз. На тёмных клетках поперечная полоска идёт поверх основы, на светлых — под ней.</li><li>Сдвинь ряды вплотную, подклей края. Приклей вторую перемычку снизу. Укрась оба края ромбами.</li></ol><p><strong>Проверь себя</strong> · Полоски лежат ровно, а узор совпадает со схемой.</p></article><article><div><h3>6 класс · Бумажная мозаика</h3></div><p>Бумага двух цветов, плотная основа 8 × 8 см, линейка, ножницы и клей.</p><ol><li>На основе разметь квадрат из восьми рядов и восьми столбцов. Сторона клетки — 1 см.</li><li>Посчитай, сколько нужно квадратов каждого цвета. Нарежь полоски шириной 1 см, затем раздели их на квадраты.</li><li>Выложи рисунок без клея. Проверь границы фигур и совпадение соседних рядов.</li><li>Приклей по одному ряду, начиная от верхнего края. Сравни мозаику с эскизом издалека.</li></ol><p><strong>Проверь себя</strong> · Все 64 клетки заполнены, а силуэт хорошо читается.</p></article><article><div><h3>7 класс · Эскиз для выжигания</h3></div><p>Бумага, циркуль, карандаш, ластик и коричневый фломастер. Работаем на бумаге.</p><ol><li>Построй окружность радиусом 4 см или обведи шаблон. Через центр проведи две взаимно перпендикулярные оси.</li><li>Отметь внутреннюю границу каймы. Перенеси основные элементы от центра к краям.</li><li>Оставь промежутки между соседними линиями. Проверь, где мелкие детали могут слиться.</li><li>Убери вспомогательные линии. Обведи узор фломастером и оцени его с расстояния в один шаг.</li></ol><p><strong>Проверь себя</strong> · Мотив помещается внутри каймы, соседние линии различимы.</p></article><article><div><h3>8 класс · Брелок «Торсық»</h3></div><p>Бумага, простой карандаш, ластик, цветные карандаши и ножницы.</p><ol><li>Сложи бумагу пополам. Вдоль сгиба наметь половину сосуда с горлышком и закруглённым боковым выступом.</li><li>Вырежи по внешней линии, сохранив сгиб. Разверни заготовку, сравни контур с шаблоном.</li><li>Отметь место крепления кольца. Проведи линию шва, отступив от края примерно 3 мм.</li><li>Перенеси орнамент на середину брелока. Проверь симметрию и раскрась детали.</li></ol><p><strong>Проверь себя</strong> · Половинки совпадают, узор не заходит на шов и крепление.</p></article><article><div><h3>9 класс · Текстильное панно</h3></div><p>Миллиметровая или обычная бумага, линейка, карандаш и цветные карандаши.</p><ol><li>Начерти прямоугольник 9 × 12 см. Раздели его на 12 модулей со стороной 3 см.</li><li>Сделай пробный мотив в одном квадрате. Для своего узора раздели квадрат на сетку 9 × 9 клеток.</li><li>Повтори мотив три раза по ширине и четыре раза по высоте. Чередуй цвета соседних модулей.</li><li>Наметь подвес и бахрому за пределами полотна. Подбери место в интерьере и объясни выбор цвета.</li></ol><p><strong>Проверь себя</strong> · Границы модулей совпадают, ритм сохраняется во всех рядах.</p></article></div>
+<dialog id="ws-dialog" aria-labelledby="ws-modal-title">
+ <div class="ws-dialog-top"><div><p class="ws-label" id="ws-over"></p><h3 id="ws-modal-title"></h3></div><button type="button" class="ws-icon" id="ws-close" aria-label="Закрыть" autofocus><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+ <div class="ws-scroll" tabindex="0">
+  <div id="ws-instructions" hidden>
+   <h4>Что понадобится</h4><p id="ws-materials"></p>
+   <div class="ws-check-top"><h4>Отмечай готовые шаги</h4><span id="ws-counter" role="status"></span></div>
+   <ol id="ws-steps"></ol>
+   <div class="ws-check-card"><h4>Проверь себя</h4><p id="ws-check"></p></div>
+   <h4>Попробуй ещё</h4><p id="ws-challenge"></p>
+  </div>
+  <div id="ws-editor" hidden>
+   <p id="ws-editor-intro"></p>
+   <div class="ws-edit-wrap">
+     <div class="ws-editor-left">
+      <div class="ws-edit-tools">
+       <button type="button" class="ws-icon" id="ws-undo" title="Отменить последний штрих" aria-label="Отменить последний штрих"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h10a5 5 0 0 1 0 10h-4M9 4l-6 6 6 6"/></svg></button>
+       <button type="button" id="ws-mirror" aria-pressed="true" title="Повторять новые штрихи зеркально"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2V5M12 8V11M12 14V17M12 20V22M8 6L2 16H8ZM16 6L22 16H16Z"/></svg> Симметрия</button>
+       <button type="button" class="ws-icon" id="ws-blank" title="Очистить поле" aria-label="Очистить поле"><svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6H21M9 6V3H15V6M5 6L6 21H18L19 6M10 10V17M14 10V17"/></svg></button>
+      </div>
+      <div id="ws-draw" role="group" aria-label="Поле для рисования" aria-describedby="ws-draw-info"></div>
+     </div>
+     <div class="ws-editor-right"><div class="ws-mini"><canvas id="ws-demo" width="460" height="480" role="img" aria-label="Эскиз с твоим узором"></canvas></div>
+     <p id="ws-draw-info">Нажми на клетку или проведи по полю. Повторное нажатие стирает цвет.</p>
+     </div>
+   </div>
+  </div>
+ </div>
+ <div class="ws-dialog-end"><p role="status" id="ws-feedback"></p><button type="button" class="ws-primary" id="ws-accept"></button></div>
+</dialog>
+<script>(()=>{
+'use strict'
+const projects=[
+{short:'Закладка',name:'Плетёная закладка',file:'zakladka',w:40,h:180,cols:4,rows:16,dim:'4 × 18 см',patterns:['Шахматка','Ступени','Зигзаг'],
+ brief:'Сравни три способа плетения. Как изменится закладка, если пропустить полоску сразу под двумя соседними?',
+ tools:'Светлая и тёмная цветная бумага, линейка, карандаш, ножницы и клей.',
+ steps:['Вырежи четыре светлые полоски 1 × 18 см. Из тёмной бумаги сделай 16 полосок 1 × 4 см и две такие же перемычки.','Положи длинные полоски рядом и скрепи их сверху одной перемычкой.','Плети сверху вниз. На тёмных клетках поперечная полоска идёт поверх основы, на светлых — под ней.','Сдвинь ряды вплотную, подклей края. Приклей вторую перемычку снизу. Укрась оба края ромбами.'],
+ check:'Полоски лежат ровно, а узор совпадает со схемой.',challenge:'Сделай два разных ритма в одной закладке. Где ты поменяешь порядок переплетения?',
+ edit:'Отметь, где поперечная полоска проходит сверху. В каждом ряду оставь и тёмные, и светлые клетки.',tips:'Тёмная клетка — поперечная полоска сверху.'},
+{short:'Мозаика',name:'Бумажная мозаика',file:'mozaika',w:80,h:80,cols:8,rows:8,dim:'8 × 8 см',patterns:['Звезда','Поворот','Горы'],
+ brief:'Как показать движение с помощью квадратов? Выложи узор из 64 деталей двух цветов.',
+ tools:'Бумага двух цветов, плотная основа 8 × 8 см, линейка, ножницы и клей.',
+ steps:['На основе разметь квадрат из восьми рядов и восьми столбцов. Сторона клетки — 1 см.','Посчитай, сколько нужно квадратов каждого цвета. Нарежь полоски шириной 1 см, затем раздели их на квадраты.','Выложи рисунок без клея. Проверь границы фигур и совпадение соседних рядов.','Приклей по одному ряду, начиная от верхнего края. Сравни мозаику с эскизом издалека.'],
+ check:'Все 64 клетки заполнены, а силуэт хорошо читается.',challenge:'Поменяй местами светлое и тёмное. Какая фигура теперь выходит на первый план?',
+ edit:'Одна клетка — один бумажный квадрат. Попробуй нарисовать букву или силуэт животного.',tips:'Сторона каждого квадрата — 1 см.'},
+{short:'Выжигание',name:'Эскиз для выжигания',file:'rozetka',w:80,h:80,cols:11,rows:11,dim:'Диаметр 8 см',patterns:['Лепестки','Солнце','Снежинка'],
+ brief:'Укрась круглую подставку. Подбери узор, в котором между тёмными линиями остаётся видна древесина.',
+ tools:'Бумага, циркуль, карандаш, ластик и коричневый фломастер. Работаем на бумаге.',
+ steps:['Построй окружность радиусом 4 см или обведи шаблон. Через центр проведи две взаимно перпендикулярные оси.','Отметь внутреннюю границу каймы. Перенеси основные элементы от центра к краям.','Оставь промежутки между соседними линиями. Проверь, где мелкие детали могут слиться.','Убери вспомогательные линии. Обведи узор фломастером и оцени его с расстояния в один шаг.'],
+ check:'Мотив помещается внутри каймы, соседние линии различимы.',challenge:'Закрой ладонью часть узора. Можно ли догадаться, как продолжить рисунок?',
+ edit:'Тёмные клетки станут рисунком на древесине. Оставляй между деталями светлые промежутки.',tips:'Выполни эскиз на бумаге без выжигателя.'},
+{short:'Торсық',name:'Брелок «Торсық»',file:'torsyk',w:70,h:80,cols:11,rows:11,dim:'7 × 8 см',patterns:['Қошқармүйіз','Тюльпан','Ромб'],
+ brief:'Придумай узор для брелока в форме традиционного казахского сосуда. Оставь по краю место для шва.',
+ tools:'Бумага, простой карандаш, ластик, цветные карандаши и ножницы.',
+ steps:['Сложи бумагу пополам. Вдоль сгиба наметь половину сосуда с горлышком и закруглённым боковым выступом.','Вырежи по внешней линии, сохранив сгиб. Разверни заготовку, сравни контур с шаблоном.','Отметь место крепления кольца. Проведи линию шва, отступив от края примерно 3 мм.','Перенеси орнамент на середину брелока. Проверь симметрию и раскрась детали.'],
+ check:'Половинки совпадают, узор не заходит на шов и крепление.',challenge:'Сохрани один и тот же силуэт. Что изменится, если поменять местами цвет основы и узора?',
+ edit:'Нарисуй половину узора. Включи симметрию, чтобы каждый штрих отражался на другой стороне.',tips:'Пунктир обозначает шов. Вырезай по внешней линии.'},
+{short:'Панно',name:'Текстильное панно',file:'panno',w:90,h:120,cols:9,rows:9,dim:'9 × 12 см',patterns:['Ромбы','Ветви','Волны'],
+ brief:'Разработай панно из повторяющихся мотивов. Измени один элемент и проследи, как он задаёт ритм всему полотну.',
+ tools:'Миллиметровая или обычная бумага, линейка, карандаш и цветные карандаши.',
+ steps:['Начерти прямоугольник 9 × 12 см. Раздели его на 12 модулей со стороной 3 см.','Сделай пробный мотив в одном квадрате. Для своего узора раздели квадрат на сетку 9 × 9 клеток.','Повтори мотив три раза по ширине и четыре раза по высоте. Чередуй цвета соседних модулей.','Наметь подвес и бахрому за пределами полотна. Подбери место в интерьере и объясни выбор цвета.'],
+ check:'Границы модулей совпадают, ритм сохраняется во всех рядах.',challenge:'Как изменится размер полотна, если увеличить каждый модуль с 3 до 10 см?',
+ edit:'Измени один модуль. Его копии сразу появятся во всех двенадцати квадратах панно.',tips:'Размер указан для полотна без подвеса и бахромы.'}
+]
+const palettes=[
+ ['Бирюза','#07565a','#ffc552','#fff1cc'],
+ ['Терракота','#9b3828','#ffd384','#fff0d4'],
+ ['Индиго','#263c70','#78d7d5','#fff1cc'],
+ ['Шалфей','#2f5433','#e7ed99','#fff4c3'],
+ ['Слива','#612c50','#ffa994','#fff2d9']
+]
+const woods=[
+ ['Липа','#ffe7b0','#703e1d','#4b2311'],['Бук','#edb879','#69300f','#351a0e'],
+ ['Берёза','#f3deb1','#68391b','#432317'],['Вишня','#dc8b59','#53230f','#2d1108'],['Орех','#bb8457','#3a1c11','#230e07']
+]
+const colors=i=>i===2?woods:palettes
+const initial=i=>({i,pat:0,pal:[2,1,0,0,4][i],custom:null})
+const cells=(i,p)=>{
+ const {cols,rows}=projects[i]
+ return Array.from({length:cols*rows},(_,n)=>{
+  const x=n%cols,y=Math.floor(n/cols)
+  if(i===0)return Number([ (x+y)%2===0, (x+y)%4<2, (y+Math.min(x,3-x))%4<2 ][p])
+  return Number([['10011001','01011010','00111100','11100111','11100111','00111100','01011010','10011001'][y][x]==='1',((x<4)===(y<4)?x+y:7-x+y)%4<2,((y-Math.min(x,7-x)+8)%4<2)][p])
+ })
+}
+
+// Coordinates in this drawing system are millimetres on the pupil's A4 sheet.
+function drawPiece(c,s,mode='model',part='all'){
+ const {i,pat,pal,custom}=s, p=projects[i], {w,h}=p
+ const [,base,accent,light]=colors(i)[pal]
+ const ink='#202928',line=mode==='line',model=mode==='model',white='#fff'
+ const f=line?white:base,a=line?white:accent,l=line?white:light
+ const radius=2*Math.PI
+ function group(fn){c.save();fn();c.restore()}
+ function at(x,y,scale,fn,rotation=0,sy=scale){group(()=>{c.translate(x,y);c.rotate(rotation);c.scale(scale,sy);fn()})}
+ function path(d,fill,stroke,width=.36){
+   const o=typeof d==='string'?new Path2D(d):d
+   if(fill){c.fillStyle=fill;c.fill(o)}
+   if(stroke){c.lineWidth=width;c.strokeStyle=line?ink:stroke;c.stroke(o)}
+ }
+ function box(x,y,b,t,fill,stroke,width){
+   const d=new Path2D();d.rect(x,y,b,t);path(d,fill,stroke,width)
+ }
+ function disk(x,y,r,fill,stroke,width){
+   const d=new Path2D();d.arc(x,y,r,0,radius);path(d,fill,stroke,width)
+ }
+ function diamond(x,y,r,fill,stroke,width){
+   path('M'+x+' '+(y-r)+'l'+r+' '+r+' -'+r+' '+r+' -'+r+' -'+r+' Z',fill,stroke,width)
+ }
+ function material(rect){
+  if(!model)return
+  const grad=c.createLinearGradient(0,0,w,h)
+  grad.addColorStop(0,'#ffffff23');grad.addColorStop(.55,'#ffffff00');grad.addColorStop(1,'#20070724')
+  path(rect,grad)
+ }
+ function repeat(n,fn){for(let j=0;j<n;j++)at(0,0,1,()=>fn(j),j*radius/n)}
+ function pixels(grid,cols,rows,x,y,unit,fill,back,edge,stroke){
+   if(back)box(x,y,cols*unit,rows*unit,back)
+   grid.forEach((v,k)=>{
+    const xx=x+(k%cols)*unit,yy=y+Math.floor(k/cols)*unit
+    if(v)box(xx,yy,unit+.006,unit+.006,fill)
+    if(edge)box(xx,yy,unit,unit,null,edge,stroke)
+    if(line&&v&&!edge){
+      c.lineWidth=stroke;c.strokeStyle=ink;c.beginPath()
+      const draw=(x1,y1,x2,y2)=>{c.moveTo(xx+x1,yy+y1);c.lineTo(xx+x2,yy+y2)}
+      if(k%cols===0||!grid[k-1])draw(0,0,0,unit)
+      if(k%cols===cols-1||!grid[k+1])draw(unit,0,unit,unit)
+      if(!grid[k-cols])draw(0,0,unit,0)
+      if(!grid[k+cols])draw(0,unit,unit,unit)
+      c.stroke()
+    }
+   })
+ }
+ // Normalised drawing space from -50 to 50, centred on the work.
+ function emblem(size,primary,secondary,background){
+  const stroke=line?ink:null, sw=.29/size
+  const solid=(d,color=primary)=>path(d,color,stroke,sw)
+  if(pat===3&&custom){
+   const n=p.cols
+   pixels(custom,n,n,-50,-50,100/n,primary,null,null,sw)
+   return
+  }
+  if(i===3){
+   if(pat===0){
+    for(const mirror of [1,-1])at(0,0,mirror,()=>{
+      solid('M 0 -49 C 8 -37 23 -37 29 -26 C 34 -15 26 -6 17 -8 C 7 -10 11 -23 18 -21 C 16 -18 17 -14 20 -15 C 26 -16 22 -26 15 -26 C 2 -26 2 -5 17 0 C 36 6 52 -10 43 -27 C 53 -17 50 0 41 7 C 36 12 29 14 20 13 C 32 17 39 26 35 37 C 33 29 27 24 18 24 C 9 24 10 16 4 13 L 0 18 Z')
+      solid('M 0 21 Q 6 21 11 31 Q 18 43 29 39 Q 24 46 13 44 Q 7 43 0 49 Z',secondary)
+    },0,1)
+    diamond(0,-18,6,background,stroke,sw)
+    diamond(0,7,4.8,secondary,stroke,sw)
+   }else if(pat===1){
+    solid('M-4 39V-3H4V39L0 50Z')
+    solid('M0 8Q-23 6 -25 -15L-31 -38Q-13 -32 -8 -18L0 -50L8 -18Q13 -32 31 -38L25 -15Q23 6 0 8Z')
+    solid('M0 -2Q-15 -6 0 -23Q15 -6 0 -2Z',background)
+    for(const m of [1,-1])at(0,0,m,()=>solid('M5 36Q10 7 48 -2Q29 6 32 22Q29 33 5 36Z',secondary),0,1)
+   }else{
+    solid('M0 -49L31 -18L16 -3L29 10L43 -4L50 3L29 24L9 4L2 11L24 33L8 49L0 41L-8 49L-24 33L-2 11L-9 4L-29 24L-50 3L-43 -4L-29 10L-16 -3L-31 -18Z')
+    diamond(0,-18,16,background,stroke,sw);diamond(0,-18,7,secondary,stroke,sw)
+    diamond(0,32,7,background,stroke,sw)
+   }
+  }else if(i===2){
+   if(pat===0){
+    repeat(8,()=>{
+     solid('M0 -8 Q-18 -28 0 -49 Q18 -28 0 -8Z')
+     solid('M0 -16 Q-7 -27 0 -40 Q7 -27 0 -16Z',background)
+     at(0,0,1,()=>diamond(0,-40,4.2,secondary,stroke,sw),Math.PI/8)
+    })
+    disk(0,0,6,primary,stroke,sw)
+   }else if(pat===1){
+    repeat(12,()=>solid('M-4 -24 L0 -49 L4 -24Z'))
+    disk(0,0,20,primary,stroke,sw);disk(0,0,15,background,stroke,sw)
+    repeat(4,()=>solid('M0 -2L-4 -6L0 -13L4 -6Z',secondary))
+   }else{
+    repeat(6,()=>{
+     path('M0 -45 V0 M-12 -34 L0 -24 L12 -34 M-9 -20 L0 -13 L9 -20',null,line?ink:primary,line?sw*1.4:3.5)
+     disk(0,-45,3.5,primary,stroke,sw);at(0,0,1,()=>diamond(0,-25,4.8,secondary,stroke,sw),Math.PI/6)
+    })
+    disk(0,0,5,secondary,stroke,sw)
+   }
+  }else{
+   if(pat===0){
+    diamond(0,0,46,primary,stroke,sw);diamond(0,0,31,background,stroke,sw)
+    diamond(0,0,19,secondary,stroke,sw)
+    repeat(4,()=>solid('M-42 -42H-14L-42 -14Z',secondary))
+   }else if(pat===1){
+    repeat(4,()=>solid('M0 -6Q-13 -25 -40 -40Q-13 -43 0 -15Q13 -43 40 -40Q13 -25 0 -6Z'))
+    diamond(0,0,14,secondary,stroke,sw)
+   }else{
+    for(const dy of [-26,0,26])at(0,dy,1,()=>solid('M-45 0Q-28 -24 0 -7T45 -12L45 2Q30 24 0 7T-45 14Z',dy===0?secondary:primary))
+   }
+  }
+ }
+ function badge(x,y,scale,front=a,extra=l,back=f){
+  at(x,y,scale,()=>emblem(scale,front,extra,back))
+ }
+ c.save()
+ c.lineJoin='round';c.lineCap='round'
+ if(part==='motif'&&i>1){badge(0,0,1,i===2?'#713915':'#11645d',i===2?'#9d5424':'#ca7326','#fffdfa');c.restore();return}
+ if(i===0||i===1){
+   const grid=pat===3?custom:cells(i,pat), rows=p.rows, cols=p.cols
+   if(i===0){
+    if(model){
+      at(20,1,1,()=>{
+       path('M0 4Q-2 -8 4 -12Q7 -16 1 -20Q-6 -24 -3 -9L0 4',null,base,1.6)
+       for(let j=-3;j<=3;j++)path('M0 -19 Q'+j+' -25 '+(j*1.6-1)+' -33',null,j%2?accent:base,1.16)
+       box(-2,-22,4,3,accent)
+      })
+    }
+    box(0,0,40,180,a,line?ink:'#58330b50',.4)
+    grid.forEach((v,k)=>{
+     const x=(k%4)*10,y=Math.floor(k/4)*10+10
+     const fill=v?f:a
+     box(x,y,10,10,fill,line?'#222':'#73533963',line?.23:.14)
+     if(line){
+       if(v){
+        path('M'+(x+1.8)+' '+(y+5)+'h6.4',null,ink,.4)
+       }else path('M'+(x+5)+' '+(y+1.8)+'v6.4',null,ink,.4)
+     }else if(model){
+       const g=c.createLinearGradient(x,y,x+(v?0:10),y+(v?10:0))
+       g.addColorStop(0,'#ffffff4a');g.addColorStop(.35,'#ffffff05');g.addColorStop(1,'#00000028')
+       box(x,y,10,10,g)
+     }
+    })
+    for(const y of [0,170]){
+     box(0,y,40,10,f,line?ink:'#341e1f55',.25)
+     for(let x=5;x<40;x+=10)diamond(x,y+5,2.55,a,line?ink:null,.21)
+    }
+    if(model)disk(20,4,1.9,light,'#c69238',1.1)
+   }else{
+    pixels(grid,cols,rows,0,0,10,line?'#cecece':f,a,line?ink:'#fffae9',line?.24:.47)
+    if(model){
+     for(let j=0;j<8;j++)for(let k=0;k<8;k++){
+      const x=k*10,y=j*10
+      path('M'+(x+.5)+' '+(y+9.36)+'h8.9V'+(y+.53),null,'#19050935',.6)
+     }
+     material('M0 0H80V80H0Z')
+    }
+   }
+ }else if(i===2){
+  if(model)disk(0+40,41,40,'#8e582e')
+  disk(40,40,40,f,line?ink:accent,.48)
+  if(model)group(()=>{
+   c.beginPath();c.arc(40,40,39.75,0,radius);c.clip()
+   for(let j=0;j<55;j++)path('M0 '+(1.55*j)+' q15 '+(j%7-4)+' 39 '+(.6*Math.sin(j))+' t50 1',null,j%3?'#aa72392c':'#fff4cb73',.18+j%4*.08)
+   material('M0 0H80V80H0Z')
+  })
+  disk(40,40,36,null,accent,line?.3:.77);disk(40,40,33,null,accent,line?.26:.45)
+  at(40,40,1,()=>repeat(36,()=>diamond(0,-34.5,1.05,a,line?ink:null,.18)))
+  badge(40,40,pat===3?.43:.605,a,l,f)
+ }else if(i===3){
+  at(35,0,1,()=>{
+   const shape='M-6 0 Q-8 0 -8 2 L-8 7 Q-8 8 -6 9 L-6 22 Q-6 29 -11 32 C-20 39 -25 33 -22 28 C-20 25 -16 24 -16 22 C-16 18 -22 17 -26 20 Q-35 26 -35 47 C-35 66 -20 80 0 80 C20 80 35 66 35 47 Q35 26 26 20 C22 17 16 18 16 22 C16 24 20 25 22 28 C25 33 20 39 11 32 Q6 29 6 22 L6 9 Q8 8 8 7 L8 2 Q8 0 6 0Z'
+   if(model)at(.1,1,1,()=>path(shape,'#632d19','#442819',.5))
+   path(shape,f,line?ink:'#38170c',line?.36:.42)
+   material(shape)
+   if(model)group(()=>{
+    c.clip(new Path2D(shape))
+    let seed=67
+    const rand=()=>{seed=seed*16807%2147483647;return seed/2147483647}
+    for(let k=0;k<3400;k++)box(rand()*70-35,rand()*80,.26,.17,k%2?'#ffffff30':'#00000032')
+   })
+   const edge='M-3 11 V22 Q-3 30 -9.3 34.5 C-21 43 -30 34 -24 25 Q-32 30 -32 47 C-32 65 -18 77 0 77 C18 77 32 65 32 47 Q32 30 24 25 C30 34 21 43 9.3 34.5 Q3 30 3 22V11'
+   group(()=>{c.setLineDash([1.32,1.08]);path(edge,null,light,line?.25:.43)})
+   path('M-6 9H6M-6 12H6M-6 23H6M-6 26H6',null,accent,line?.26:.73)
+   diamond(0,17.5,2,a,line?ink:null,.23)
+   diamond(0,32,2.5,a,line?ink:null,.25)
+   disk(0,4.6,2.2,a,line?ink:'#825a19',.34)
+   disk(0,4.6,1.27,line?white:'#231b12',line?ink:light,.24)
+   if(model){
+    const metal=c.createLinearGradient(-9,-14,9,-2)
+    ;[[0,'#ac6d24'],[.28,'#ffefaa'],[.65,'#ba7b29'],[1,'#ffe683']].forEach(([u,v])=>metal.addColorStop(u,v))
+    disk(0,-9.3,8.8,null,'#65441e',1.45);disk(0,-9.4,8.8,null,metal,1.04)
+    path('M-1.05 4.9Q-3 -2.5 0 -2.5T1.05 4.9Q0 6 -1.05 4.9',null,metal,1.04)
+   }
+   badge(0,54,pat===3?.32:.392)
+   for(let k of [-1,1])at(0,0,k,()=>{
+    diamond(24,48,3.15,a,line?ink:null,.26);diamond(24,48,1.3,f,line?ink:null,.19)
+    if(pat!==3)path('M23 55Q21 64 13 68 Q18 60 23 55Z',l,line?ink:null,.25)
+   },0,1)
+  })
+ }else if(i===4){
+  if(model){
+    path('M0 -5L45 -23L90 -5',null,'#9a6a3c',1.1)
+    path('M-8 -4H98',null,'#936031',4.8);path('M-8 -4.8H98',null,'#d79d61',2)
+    for(let j=4;j<=86;j+=10)box(j,-5,4,6,accent)
+    for(let j=1;j<90;j+=2)path('M'+j+' 120 v'+(7+(j%6)),null,j%10<5?base:accent,1.24)
+  }
+  box(0,0,90,120,f)
+  for(let row=0;row<4;row++)for(let col=0;col<3;col++){
+   const x=col*30,y=row*30,rev=(row+col)%2,bg=rev?a:f,front=rev?f:a
+   box(x,y,30,30,bg,line?ink:'#fcf3da7d',line?.24:.4)
+   badge(x+15,y+15,pat===3?.3:.263,front,l,bg)
+  }
+  if(model){
+   for(let j=.4;j<120;j+=.7)path('M0 '+j+'h90',null,'#32170026',.18)
+   for(let j=.4;j<90;j+=.7)path('M'+j+' 0v120',null,'#fff9e32a',.16)
+  }
+ }
+ c.restore()
+}
+
+// Use the same shapes as the editor. A printed millimetre is ten pixels on the page.
+function makePDF(s){
+ const p=projects[s.i], long=s.i===0, mat=s.i===4
+ const paper=document.createElement('canvas')
+ paper.width=2100;paper.height=2970
+ const c=paper.getContext('2d',{alpha:false})
+ const teal='#0e4242',green='#006e65',gray='#365452',text='#163332',gold='#ac5523'
+ c.scale(10,10)
+ function box(x,y,w,h,fill){c.fillStyle=fill;c.fillRect(x,y,w,h)}
+ function rule(x,y,r,b,clr='#9eb5ae',lw=.26){
+  c.strokeStyle=clr;c.lineWidth=lw;c.beginPath();c.moveTo(x,y);c.lineTo(r,b);c.stroke()
+ }
+ function font(size,strong){c.font=(strong?'700 ':'400 ')+size+'px Workshop,Arial,sans-serif'}
+ function write(str,x,y,size=3.7,strong=false,color=text,align='left',max=184){
+  font(size,strong);c.textAlign=align;c.fillStyle=color;c.fillText(str,x,y,max)
+ }
+ function wrap(str,x,y,width,sz=3.8,leading=5.35,render=true,clr=text){
+  font(sz,false)
+  const lines=[];let row=''
+  for(const word of str.split(' ')){
+   const v=row?row+' '+word:word
+   if(row&&c.measureText(v).width>width){lines.push(row);row=word}
+   else row=v
+  }
+  lines.push(row)
+  if(render)lines.forEach((r,n)=>write(r,x,y+leading*n,sz,false,clr,'left',width))
+  return y+lines.length*leading
+ }
+ function sample(cx,cy,mode){
+  c.save();c.translate(cx-p.w/2,cy-p.h/2);drawPiece(c,s,mode);c.restore()
+ }
+ box(0,0,210,297,'#ffffff')
+ box(12,10,8,1.05,'#ecaa30')
+ write('МАСТЕРСКАЯ ИВАНА РОДИОНОВА',23,11.8,3.3,true,green)
+ write('ХУДОЖЕСТВЕННЫЙ ТРУД   /   '+(s.i+5)+' КЛАСС',198,11.8,3.3,true,green,'right')
+ write(p.name,12,24,7.6,true,teal,'left',146);write(p.dim,198,23.6,4.1,true,teal,'right',42)
+ write('Имя',12,34,3.55,true);rule(22,34.6,93,34.6)
+ write(name(s)+'   /   '+palette(s)[0],198,34,3.7,true,gray,'right',101)
+ rule(12,39,198,39,teal,.45)
+ const left=long?33:56,right=long?82:154
+ const y=long?143:mat?112:98
+ write('Цветной эскиз',left,47,3.8,true,green,'center')
+ write(long?'Схема 1:1':'Шаблон 1:1',right,47,3.8,true,green,'center')
+ sample(left,y,'flat');sample(right,y,'line')
+ const x=long?111:12,w=long?87:186
+ if(long){
+  wrap('В схеме горизонтальная черта означает, что поперечная полоска идёт сверху, вертикальная — снизу.',12,242,90,3.38,4.47,true,gray)
+  rule(106,43,106,255,'#c4d5cf')
+ }else{
+  let tip=p.tips
+  if(s.i===1){
+   const count=(s.pat===3?s.custom:cells(1,s.pat)).reduce((n,v)=>n+v,0)
+   tip+=' Тёмных квадратов — '+count+', светлых — '+(64-count)+'.'
+  }
+  write(tip,105,mat?179:149,3.52,false,gray,'center',185)
+  rule(12,mat?183:155,198,mat?183:155,'#b2c9bf')
+  rule(105,44,105,mat?174:141,'#c8d7d3')
+ }
+ function instructions(sz,render){
+  const leading=sz*1.38
+  let pos=long?47:mat?190:164
+  if(render)write('Материалы',x,pos,4.1,true,green)
+  pos=wrap(p.tools,x,pos+6.2,w,sz,leading,render,gray)
+  pos+=mat?1.5:4
+  if(render)write('Ход работы',x,pos,4.1,true,green)
+  pos+=6.5
+  p.steps.forEach((step,k)=>{
+   if(render){
+    box(x,pos-3.5,4.4,4.4,'#f6e8cb')
+    write(String(k+1),x+2.2,pos-.1,3.12,true,'#693813','center')
+   }
+   pos=wrap(step,x+7,pos,w-7,sz,leading,render)+(mat?1.45:long?4.1:2.45)
+  })
+  if(!mat&&pos+16<258){
+   if(render)write('Попробуй ещё',x,pos+2,3.8,true,gold)
+   const end=wrap(p.challenge,x,pos+8,w,sz,leading,false,gold)
+   if(end<=259){if(render)wrap(p.challenge,x,pos+8,w,sz,leading,true,gold);pos=end}
+   else if(render)box(x,pos-2,w,7,'white')
+  }
+  return pos
+ }
+ let size=long?3.98:mat?3.72:3.88
+ while(instructions(size,false)>259&&size>3.1)size-=.06
+ instructions(size,true)
+ box(12,261,186,11,'#ecf4ee')
+ write('Проверь себя',15,268,3.65,true,green)
+ write(p.check,45,268,3.55,false,text,'left',150)
+ rule(12,276,198,276)
+ write('Печатай на листе А4 в масштабе 100%.',12,282,3.45,true,teal)
+ write('ivanrodionoff-design.github.io',12,287.5,3.17,false,gray)
+ write('Проверка масштаба · 5 см',173,281,3.04,true,gray,'center')
+ rule(148,286,198,286,teal,.32)
+ for(let k=0;k<=5;k++)rule(148+10*k,286-(k===0||k===5?2.2:1.15),148+10*k,287.5,teal,.32)
+ const jpg=paper.toDataURL('image/jpeg',.96)
+ if(!jpg.startsWith('data:image/jpeg;base64,'))throw Error('JPEG')
+ const data=atob(jpg.substring(jpg.indexOf(',')+1))
+ const bytes=new Uint8Array(data.length)
+ for(let j=0;j<data.length;j++)bytes[j]=data.charCodeAt(j)
+ const encoder=new TextEncoder(),parts=[],offsets=[0]
+ let n=0
+ const put=val=>{const b=typeof val==='string'?encoder.encode(val):val;parts.push(b);n+=b.length}
+ const obj=(k,data)=>{offsets[k]=n;put(k+' 0 obj\n'+data+'\nendobj\n')}
+ put('%PDF-1.4\n');put(new Uint8Array([37,226,227,207,211,10]))
+ obj(1,'<< /Type /Catalog /Pages 2 0 R >>')
+ obj(2,'<< /Type /Pages /Count 1 /Kids [3 0 R] >>')
+ obj(3,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.2756 841.8898] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>')
+ offsets[4]=n;put('4 0 obj\n<< /Type /XObject /Subtype /Image /Width 2100 /Height 2970 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length '+bytes.length+' >>\nstream\n')
+ put(bytes);put('\nendstream\nendobj\n')
+ const commands='q\n595.2756 0 0 841.8898 0 0 cm\n/Im0 Do\nQ\n'
+ obj(5,'<< /Length '+commands.length+' >>\nstream\n'+commands+'endstream')
+ const xref=n
+ put('xref\n0 6\n0000000000 65535 f \n')
+ for(const off of offsets.slice(1))put(String(off).padStart(10,'0')+' 00000 n \n')
+ put('trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n')
+ return new Blob(parts,{type:'application/pdf'})
+}
+
+const root=document.getElementById('craft')
+const q=selector=>root.querySelector(selector), all=sel=>Array.from(root.querySelectorAll(sel))
+const buttons=(sel,active)=>all(sel).forEach((b,n)=>b.setAttribute('aria-pressed',String(n===active)))
+const icons={check:'<svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12L10 18L20 6"/></svg>',pencil:'<svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3q1-1 2 0l2 2q1 1 0 2L8 20 3 21ZM14 6l4 4M4 16l4 4M13 20h8"/></svg>',download:'<svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>',done:'<svg class="ws-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12L10 18L20 6"/></svg>'}
+const states=projects.map((_,i)=>initial(i)), marked=projects.map(()=>[false,false,false,false])
+let active=3, view='model'
+const piece=()=>states[active], current=()=>projects[active]
+const name=s=>s.pat===3?'Свой узор':projects[s.i].patterns[s.pat]
+const palette=s=>colors(s.i)[s.pal]
+const modal=q('#ws-dialog'),frame=q('#ws-model'),out=q('#ws-done')
+const defaultMessage=out.textContent
+function paint(el,s,mode,kind){
+ const {w,h}=projects[s.i], c=el.getContext('2d'),W=el.width,H=el.height,i=s.i
+ c.save();c.clearRect(0,0,W,H)
+ c.translate(W/2,H/2)
+ if(kind==='pattern'){
+  if(i>1){
+   c.scale(W/110,H/110)
+   drawPiece(c,{...s,pal:0},'mini','motif')
+  }else{
+   const g=cells(i,s.pat),n=i===0?4:8,unit=W/n
+   for(let y=0;y<n;y++)for(let x=0;x<n;x++){
+    c.fillStyle=g[y*n+x]?'#07565a':'#f9d475'
+    c.fillRect(-W/2+unit*x+1,-H/2+unit*y+1,unit-2,unit-2)
+   }
+  }
+ }else{
+  const top=mode==='model'?[34,0,0,19,24][i]:0,bottom=mode==='model'?[1,0,2,2,13][i]:0
+  const scale=.93*Math.min(W/(w+(top&&i===4?18:0)),H/(h+top+bottom))
+  c.scale(scale,scale)
+  if(i===0&&kind==='tab')c.rotate(.37)
+  if(i===0&&kind!=='tab'&&mode==='model')c.rotate(.12)
+  if(i===1&&kind==='tab')c.rotate(-.1)
+  c.translate(-w/2,-(h-top+bottom)/2)
+  drawPiece(c,s,mode)
+ }
+ c.restore()
+}
+projects.forEach((p,i)=>{
+ const b=document.createElement('button')
+ b.type='button';b.dataset.grade=String(5+i)
+ b.setAttribute('aria-label',(5+i)+' класс. '+p.name)
+ b.innerHTML='<canvas width="146" height="146" aria-hidden="true"></canvas><span><small>'+(5+i)+' класс</small><b>'+p.short+'</b></span>'
+ q('#ws-tabs').append(b)
+ b.onclick=()=>{active=i;view='model';update(true)}
+})
+for(let j=0;j<5;j++){
+ const b=document.createElement('button');b.type='button';b.dataset.palette=String(j)
+ b.innerHTML='<i aria-hidden="true">'+icons.check+'</i>';q('#ws-colors').append(b)
+ b.onclick=()=>{piece().pal=j;view='model';update()}
+}
+function update(rebuild=false){
+ const s=piece(),p=current()
+ buttons('[data-grade]',active)
+ q('#ws-product').textContent=p.name
+ q('#ws-brief').textContent=p.brief
+ q('.ws-size span').textContent=p.dim
+ q('#ws-pattern-name').textContent=name(s)
+ q('#ws-palette-name').textContent=palette(s)[0]
+ q('#ws-edit').title=s.custom?'Открыть свой рисунок':'Нарисовать узор по клеткам'
+ q('#ws-color-title').textContent=active===2?'Тон дерева':'Палитра'
+ q('#ws-live').textContent=[p.name,name(s),palette(s)[0],p.dim].join('. ')
+ buttons('[data-view]',view==='line'?1:0)
+ q('.ws-sheet').classList.toggle('ws-outline',view==='line')
+ paint(frame,s,view)
+ frame.setAttribute('aria-label',[p.name,view==='line'?'Контур':'Цветной эскиз',name(s),p.dim].join('. '))
+ out.textContent=defaultMessage
+ if(rebuild){
+  all('[data-pattern]').forEach((b,k)=>{
+   b.title=p.patterns[k];b.setAttribute('aria-label',p.patterns[k])
+   paint(b.querySelector('canvas'),{...s,pat:k},'mini','pattern')
+  })
+  all('[data-palette]').forEach((b,k)=>{
+   const [title,base,accent,light]=colors(active)[k]
+   b.title=title;b.setAttribute('aria-label',title)
+   const mark=b.querySelector('i');mark.style.color=active===2?'#311c14':'white'
+   mark.style.background=active<2?'linear-gradient(110deg,'+base+' 53%,'+accent+' 53%)':'linear-gradient(110deg,'+base+' 48%,'+accent+' 48% 74%,'+light+' 74%)'
+  })
+ }
+ buttons('#ws-patterns button',s.pat);buttons('[data-palette]',s.pal)
+ paint(all('[data-grade] canvas')[active],s,'model','tab')
+}
+all('[data-view]').forEach(b=>b.onclick=()=>{view=b.dataset.view;update()})
+all('[data-pattern]').forEach((b,i)=>b.onclick=()=>{piece().pat=i;update()})
+q('#ws-shuffle').onclick=()=>{
+ const s=piece()
+ s.pat=s.pat===3?Math.floor(Math.random()*3):(s.pat+1+Math.floor(Math.random()*2))%3
+ s.pal=(s.pal+1+Math.floor(Math.random()*4))%5;view='model';update()
+}
+function download(){
+ try{
+  const s=piece(),pdf=makePDF(s)
+  const url=URL.createObjectURL(pdf),b=document.createElement('a')
+  b.href=url;b.download='Eskiz_'+(s.i+5)+'_'+current().file+'.pdf'
+  root.appendChild(b);b.click();b.remove()
+  window.setTimeout(()=>URL.revokeObjectURL(url),120000)
+  out.textContent='PDF подготовлен. При печати выбери масштаб 100%.'
+ }catch(ex){
+  out.textContent='Не удалось подготовить PDF. Открой страницу в браузере и попробуй ещё раз.'
+ }
+}
+q('#ws-pdf').onclick=download
+const feedback=q('#ws-feedback'),accept=q('#ws-accept'),grid=q('#ws-draw')
+let editor=false,draft=[],undo=[],mirror=true,previous,drag=null,prevFocus
+function openDialog(editing){
+ editor=editing;prevFocus=editing?q('#ws-edit'):q('#ws-how')
+ q('#ws-editor').hidden=!editing;q('#ws-instructions').hidden=editing
+ q('#ws-over').textContent=(active+5)+' класс · '+(editing?'Свой узор':'Ход работы')
+ q('#ws-modal-title').textContent=current().name
+ feedback.textContent='';accept.disabled=false
+ accept.innerHTML=editing?icons.check+' Применить узор':icons.done+' Закрыть'
+ if(editing)editStart();else guide()
+ modal.showModal();q('.ws-scroll').scrollTop=0;q('#ws-close').focus({preventScroll:true})
+}
+function guide(){
+ const p=current()
+ q('#ws-materials').textContent=p.tools;q('#ws-check').textContent=p.check
+ q('#ws-challenge').textContent=p.challenge
+ const list=q('#ws-steps');list.replaceChildren()
+ const sync=()=>{
+  const count=marked[active].filter(Boolean).length
+  q('#ws-counter').textContent=count+' из 4'
+  feedback.textContent=count===4?'Готово! Расскажи, что ты изменил в эскизе.':''
+ }
+ p.steps.forEach((t,k)=>{
+   const li=document.createElement('li')
+   li.innerHTML='<label><input type="checkbox"><span>'+(k+1)+'. '+t+'</span></label>'
+   const cb=li.querySelector('input');cb.checked=marked[active][k]
+   cb.onchange=()=>{marked[active][k]=cb.checked;sync()}
+   list.append(li)
+ })
+ sync()
+}
+q('#ws-edit').onclick=()=>openDialog(true)
+q('#ws-how').onclick=()=>openDialog(false)
+q('#ws-close').onclick=()=>modal.close()
+modal.onclose=()=>{drag=null;if(prevFocus)prevFocus.focus({preventScroll:true})}
+modal.onclick=e=>{
+ if(e.target!==modal)return
+ const r=modal.getBoundingClientRect()
+ if(e.clientX<r.left||e.clientY<r.top||e.clientX>r.right||e.clientY>r.bottom)modal.close()
+}
+function editStart(){
+ const p=current(),s=piece()
+ draft=s.custom?s.custom.slice():active<2?cells(active,s.pat):Array(p.cols*p.rows).fill(0)
+ mirror=active>=2;undo=[];drag=null
+ q('#ws-editor-intro').textContent=p.edit
+ grid.style.setProperty('--cols',p.cols)
+ grid.style.setProperty('--rows',p.rows)
+ grid.style.setProperty('--paint',active===2?palette(s)[1]:active>=3?palette(s)[2]:palette(s)[1])
+ grid.style.setProperty('--empty',active===2?palette(s)[2]:active>=3?palette(s)[1]:palette(s)[2])
+ grid.classList.toggle('ws-long',active===0)
+ grid.replaceChildren()
+ draft.forEach((v,k)=>{
+  const b=document.createElement('button');b.type='button';b.dataset.cell=k;b.tabIndex=k===0?0:-1
+  b.setAttribute('aria-label','Ряд '+(Math.floor(k/p.cols)+1)+', столбец '+(k%p.cols+1))
+  b.onclick=e=>{if(!e.detail){remember();mark(k,1-draft[k]);renderDraft()}}
+  grid.append(b)
+ })
+ renderDraft()
+}
+function updateSymmetry(){q('#ws-mirror').setAttribute('aria-pressed',String(mirror));grid.classList.toggle('ws-mirrored',mirror)}
+function renderDraft(){
+ const p=current()
+ updateSymmetry()
+ Array.from(grid.children).forEach((b,k)=>b.setAttribute('aria-pressed',String(!!draft[k])))
+ paint(q('#ws-demo'),{...piece(),pat:3,custom:draft},'model')
+ q('#ws-undo').disabled=!undo.length
+ q('#ws-blank').disabled=!draft.some(Boolean)
+ let tip=''
+ if(!draft.some(Boolean))tip='Закрась хотя бы одну клетку.'
+ else if(!draft.includes(0))tip='Оставь хотя бы одну клетку фона.'
+ if(active===0){
+  for(let j=0;j<p.rows;j++){
+   const count=draft.slice(j*4,j*4+4).reduce((a,b)=>a+b,0)
+   if(count===0||count===4){tip='В ряду '+(j+1)+' нужны оба цвета.';break}
+  }
+ }
+ feedback.textContent=tip
+ accept.disabled=!!tip
+}
+function remember(){undo.push(draft.slice());if(undo.length>70)undo.shift()}
+function mark(k,val){
+ if(k<0||k>=draft.length)return
+ draft[k]=val
+ if(mirror){const cols=current().cols;draft[k+cols-1-2*(k%cols)]=val}
+}
+q('#ws-undo').onclick=()=>{if(undo.length){draft=undo.pop();renderDraft()}}
+q('#ws-blank').onclick=()=>{remember();draft.fill(0);renderDraft()}
+q('#ws-mirror').onclick=()=>{mirror=!mirror;updateSymmetry()}
+grid.onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0||e.target.dataset.cell==null)return
+ const k=Number(e.target.dataset.cell)
+ grid.setPointerCapture(e.pointerId)
+ remember();drag={id:e.pointerId,value:1-draft[k]};previous=k;mark(k,drag.value);renderDraft()
+}
+grid.onpointermove=e=>{
+ if(!drag||drag.id!==e.pointerId)return
+ const r=grid.getBoundingClientRect(),{rows,cols}=current()
+ const x=Math.floor(cols*(e.clientX-r.left)/r.width),y=Math.floor(rows*(e.clientY-r.top)/r.height)
+ if(x<0||y<0||x>=cols||y>=rows)return
+ const k=y*cols+x
+ if(k===previous)return
+ const dx=x-previous%cols,dy=y-Math.floor(previous/cols)
+ const length=Math.max(Math.abs(dx),Math.abs(dy))
+ for(let j=0;j<length;j++)mark(Math.round(y-j*dy/length)*cols+Math.round(x-j*dx/length),drag.value)
+ previous=k;renderDraft()
+}
+grid.onfocusin=e=>{if(e.target.dataset.cell!=null){const old=grid.querySelector('button[tabindex=\"0\"]');if(old&&old!==e.target)old.tabIndex=-1;e.target.tabIndex=0}}
+grid.onpointerup=grid.onpointercancel=grid.onlostpointercapture=()=>{drag=null}
+grid.onkeydown=e=>{
+ const k=Number(e.target.dataset.cell),w=current().cols
+ if(!Number.isInteger(k))return
+ const shifts={ArrowLeft:k%w===0?0:-1,ArrowRight:k%w===w-1?0:1,ArrowUp:-w,ArrowDown:w}
+ if(!(e.key in shifts))return
+ e.preventDefault()
+ const next=grid.children[k+shifts[e.key]]
+ if(next){e.target.tabIndex=-1;next.tabIndex=0;next.focus()}
+}
+accept.onclick=()=>{
+ if(editor){
+  piece().custom=draft.slice();piece().pat=3;view='model';update()
+ }
+ modal.close()
+}
+states.forEach((s,i)=>paint(all('[data-grade] canvas')[i],s,'model','tab'))
+update(true)
+q('#ws-original').hidden=true;q('.ws-js').hidden=false
+
+})()</script>
+</section>
+
 <section id="gallery"><p class="tag">Школьная мастерская</p><h2>Работы учеников</h2><p>Выберите работу, чтобы рассмотреть её крупнее. Используйте стрелки для перехода между фотографиями.</p><h3>Декоративная работа с деревом</h3><div class="gallery wide"><button type="button" id="wolf" aria-haspopup="dialog"><img loading="lazy" src="media/work5.jpg" alt="Многослойное панно из дерева"><span><em>Панно</em>Лес в силуэте волка</span></button><button type="button" id="ornament" aria-haspopup="dialog"><img loading="lazy" src="media/work6.jpg" alt="Деревянная композиция с казахскими мотивами"><span><em>Национальный орнамент</em>Домбра и торсық</span></button><button type="button" id="winter" aria-haspopup="dialog"><img loading="lazy" src="media/work7.jpg" alt="Расписные новогодние фигурки на снегу"><span><em>Роспись по дереву</em>Зимняя упряжка</span></button></div><h3>Пирография · ёлочные украшения</h3><div class="gallery"><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/work2.jpg" alt="Деревянная подвеска с заснеженным домом и колокольчиками"><span><em>Зимний пейзаж</em>Домик в снегу</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/work0.jpg" alt="Коза рядом с цифрами 2027"><span><em>Символ года</em>Встречаем 2027 год</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/work4.jpg" alt="Подвеска с улыбающимся Дедом Морозом"><span><em>Контурный рисунок</em>Дед Мороз</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/work1.jpg" alt="Фигурка Гринча с двумя леденцами"><span><em>Фигурная подвеска</em>Гринч с леденцами</span></button><button type="button" aria-haspopup="dialog"><img loading="lazy" src="media/work3.jpg" alt="Портрет Гринча на круглой деревянной основе"><span><em>Портрет</em>Гринч в колпаке</span></button></div><h3>Робототехника</h3><div class="gallery wide"><button type="button" id="car" aria-haspopup="dialog"><img loading="lazy" src="media/work8.jpg" alt="Колёсная конструкция на поле для испытаний"><span><em>Мобильная модель</em>Машинка на трассе</span></button><button type="button" id="grab" aria-haspopup="dialog"><img loading="lazy" src="media/work9.jpg" alt="Подвижная механическая рука на колёсной платформе"><span><em>Механизмы</em>Робот с захватом</span></button><button type="button" id="mini" aria-haspopup="dialog"><img loading="lazy" src="media/work10.jpg" alt="Компактная модель рядом с ноутбуком"><span><em>Конструирование</em>Мини-робот</span></button></div></section><section id="methods" aria-labelledby="mk-title">
 <div class="mk-header"><div>
 <p class="mk-over">Для коллег</p>
