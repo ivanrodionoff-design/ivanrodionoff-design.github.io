@@ -465,7 +465,12 @@ html{overflow-x:clip}
 #craft #ws-original .ws-tip{margin:10px 0;padding:14px;background:#fff1c7;border-radius:10px}
 @media print{#craft #ws-original .ws-tip{display:none}}
 
-</style></head><body id="top">
+</style><style>
+footer{flex-wrap:wrap;align-items:center}
+#visits:not([hidden]){display:inline-flex;align-items:center;gap:9px;padding:7px 14px;border-radius:24px;background:#e1f0e9;color:#104f49;font:600 14px system-ui}
+#visits b{font-size:17px;font-variant-numeric:tabular-nums}
+@media(max-width:650px){footer{flex-direction:column;align-items:flex-start;gap:14px}}
+</style><script defer src="/visits.js"></script></head><body id="top">
 <a class="jump" href="#main">К содержанию</a>
 <header class="mast">
   <div class="inner">
@@ -1564,7 +1569,7 @@ q('.mk-tools').hidden=false;root.classList.add('mk-ready');update()
 <li>Частная школа <a href="https://yandex.kz/maps/ru/org/high_school_olzha/244911825759/" target="_blank" rel="noopener noreferrer">Olzha High School ↗</a></li></ul>
 <p style="display:flex;align-items:baseline;flex-wrap:wrap;gap:5px 10px"><strong>Электронная почта</strong><a style="color:#006d63;overflow-wrap:anywhere" href="mailto:ivan.rodionoff@gmail.com">ivan.rodionoff@gmail.com</a></p>
 <a href="https://github.com/ivanrodionoff-design">Профиль на GitHub ↗</a></section></main>
-<footer>Иван Александрович Родионов · Костанай<a href="#top">Наверх ↑</a></footer>
+<footer>Иван Александрович Родионов · Костанай<span id="visits" hidden><svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 16v-4m6 4V4m6 12V8"/></svg>Посещения сайта <b></b></span><a href="#top">Наверх ↑</a></footer>
 <script>
 const el=id=>document.getElementById(id);
 function build(){
