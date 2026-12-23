@@ -12,16 +12,16 @@
  if(!badge)return;
  async function refresh(){
  try{
- const response=await fetch(host+'/counter/TOTAL.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)});
+ const response=await fetch(host+'/counter/%2Fsite.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)});
  if(!response.ok)return;
  const {count}=await response.json();
  if(typeof count!=='string'||!/^\d[\d,.\s]*$/.test(count))return;
  const n=Number(count.replace(/\D/g,''));
- if(!Number.isSafeInteger(n)||n<1)return;
+ if(!Number.isSafeInteger(n)||n<0)return;
  badge.querySelector('b').textContent=new Intl.NumberFormat('ru-RU').format(n);
  badge.hidden=false;
  }catch{}
  }
  refresh();
- setInterval(()=>{if(!document.hidden) refresh()},60000);
+ setInterval(()=>{if(!document.hidden) refresh()},3600000);
 })();
