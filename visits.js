@@ -13,14 +13,19 @@
  async function refresh(){
  try{
  const response=await fetch(host+'/counter/%2Fsite.json',{credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(5000)});
- if(!response.ok)return;
+ if(!response.ok)throw Error();
  const {count}=await response.json();
- if(typeof count!=='string'||!/^\d[\d,.\s]*$/.test(count))return;
- const n=Number(count.replace(/\D/g,''));
+ if(!/^\d[\d,.\s]*$/.test(String(count)))throw Error();
+ const n=Number(String(count).replace(/\D/g,''));
  if(!Number.isSafeInteger(n)||n<0)return;
  badge.querySelector('b').textContent=new Intl.NumberFormat('ru-RU').format(n);
  badge.hidden=false;
- }catch{}
+  }catch{
+ const img=new Image();
+ img.alt='Счётчик GoatCounter';
+ img.onload=()=>{badge.querySelector('b').replaceChildren(img);badge.hidden=false};
+ img.src=host+'/counter/TOTAL.svg';
+ }
  }
  refresh();
  setInterval(()=>{if(!document.hidden) refresh()},3600000);
